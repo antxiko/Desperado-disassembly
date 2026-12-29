@@ -1,0 +1,511 @@
+# Generado por tools/anota.py a partir de src/final.mano. No se edita.
+L 0xACF8 el_final La pelicula, los creditos y otra vez la primera fase
+L 0xAD24 espera_del_final Cinco esperas largas
+L 0xAD50 siguiente_dibujo_del_final Los va poniendo segun la lista
+L 0xAD8C espera_entre_dibujos Un momento
+L 0xAD9A dibujo_de_32_por_4 Los siete primeros
+L 0xADDB dibujo_de_40_por_3 Tres
+L 0xADE8 dibujo_de_40_por_4 Cuatro
+L 0xADF5 dibujo_de_32_por_6 Cuatro
+L 0xAE02 dibujo_de_48_por_5 Tres
+L 0xAE0F dibujo_de_40_por_2 Tres
+L 0xAE1C dibujo_de_16_por_3 Tres
+L 0xAE2F enciende_las_letras Pone de otro color las casillas de la lista
+L 0xAE49 funde_la_pantalla Dieciseis pasadas de puntos
+L 0xAEA4 borra_unos_puntos De una casilla, con la trama que toca
+L 0xAEFE borra_los_otros_puntos La misma trama, del reves
+L 0xAFE1 monta_el_marco La pantalla de los creditos, a base de barras
+L 0xB016 pasa_los_creditos Color y texto
+L 0xB01D colorea_los_creditos Azul claro, y una franja negra
+L 0xB034 pinta_letra_de_credito En la linea que va a entrar
+L 0xB057 lee_los_creditos 40 letras por linea; 255 acaba
+L 0xB079 deja_correr_la_pantalla Treinta lineas vacias al final
+L 0xB090 una_linea_de_credito 32 letras y ocho pasos hacia arriba
+L 0xB0A4 letras_de_otro_juego La orden 254
+L 0xB0AD letras_normales La orden 253
+L 0xB0B6 pinta_la_pelicula La pantalla del cartel de cine
+L 0xB0C8 sube_una_linea Mueve el bufer 32 bytes
+L 0xB0D3 ensenia_el_bufer Los tres tercios
+L 0xB0EB ensenia_un_tercio Por columnas
+L 0xB109 guarda_el_cartel De la VRAM a la memoria: los tercios de arriba y su color
+L 0xB133 repone_el_cartel De la memoria a la VRAM
+L 0xB156 dibujo_con_un_color_por_casilla Los puntos y luego el color, uno para las ocho lineas
+L 0xB1AC borra_todo Pantalla a negro
+D 0xAD96 0xAD9A por_que_dibujo_va Donde va en la lista, y dos ceros
+D 0xADA7 0xADDB dibujos_del_final Donde esta cada uno, 26
+D 0xAE29 0xAE2F cuentas_del_fundido La pasada, la trama y la casilla
+D 0xAF59 0xAFE1 tramas_del_fundido Dieciseis, de ocho bytes, y ocho ceros o unos
+D 0xB053 0xB057 cursor_de_los_creditos El juego de letras y donde va la siguiente
+D 0xB154 0xB156 suelto_B154 Dos ceros
+D 0xB1C5 0xB1CD casilla_leida Ocho bytes de la VRAM
+D 0xB1CD 0xB1CE cuantas_filas Del dibujo que se pinta
+D 0xB1CE 0xB734 resto_de_otro_uso Lo que habia en la memoria al grabar la cinta
+D 0xB734 0xCF34 cartel_de_cine La pantalla, por columnas
+D 0xCF34 0xD234 colores_del_cartel Uno por casilla
+D 0xD234 0xE233 letras_y_figuras_del_cartel Lo que va apareciendo encima
+D 0xE233 0xED56 creditos 32 letras por linea
+D 0xED56 0xEE1E orden_de_los_dibujos Que se va poniendo, hasta un cero
+D 0xEE1E 0xEF29 luces Casillas que cambian de color
+D 0xEF29 0xF08D barras_del_marco Donde va cada barra, hasta un cero
+C 0xacf8 que se va poniendo, hasta un cero
+C 0xacfb guarda por que dibujo del final va
+C 0xacfe de la VRAM a la memoria
+C 0xad01 la pantalla del cartel de cine
+C 0xad04 A a cero, para borra la ficha de la voz A y le apunta
+C 0xad08 borra la ficha de la voz A y le apunta la partitura DE
+C 0xad0f borra la ficha de la voz A y le apunta la partitura DE
+C 0xad16 borra la ficha de la voz A y le apunta la partitura DE
+C 0xad19 los va poniendo segun la lista
+C 0xad1c apunta las tres a una partitura vacia
+C 0xad1f pone de otro color las casillas de la lista
+C 0xad22 5 vueltas
+C 0xad27 DE, una vuelta menos
+C 0xad28 queda algo en DE?
+C 0xad29 cero si los dos bytes de DE lo son
+C 0xad2a no: atras, a 0xAD27
+C 0xad2c repite desde 0xAD24, 5 vueltas
+C 0xad32 dieciseis pasadas de puntos
+C 0xad35 la pantalla de los creditos, a base de barras
+C 0xad38 color y texto
+C 0xad3b pantalla a negro
+C 0xad3e de la memoria a la VRAM
+C 0xad41 registro 1 del VDP
+C 0xad44 1, para la fase en que va
+C 0xad46 guarda la fase en que va
+C 0xad49 pinta el aviso y lee de la cinta la fase que toca
+C 0xad4c vuelven las interrupciones, y con ellas la musica
+C 0xad4d cuatro vidas y el marcador a cero
+C 0xad50 por que dibujo del final va
+C 0xad53 HL al byte siguiente de por que dibujo del final va
+C 0xad54 guarda por que dibujo del final va
+C 0xad57 lee por que dibujo del final va
+C 0xad58 mira si A es cero
+C 0xad59 sale de siguiente_dibujo_del_final si es cero
+C 0xad5a guarda A en el otro juego
+C 0xad5b lee por que dibujo del final va
+C 0xad5c 0xADA5: a lo que se suma
+C 0xad5f D a cero: solo cuenta E
+C 0xad61 x 2: por que dibujo del final va
+C 0xad62 por que dibujo del final va + por que dibujo del, a E
+C 0xad63 0xADA5: a lo que se suma + DE
+C 0xad64 E, byte bajo de la direccion leida
+C 0xad65 HL al byte siguiente, que es el que toca
+C 0xad66 D, byte alto de la direccion leida
+C 0xad67 HL pasa a DE, y al reves
+C 0xad68 recupera el A guardado
+C 0xad69 7?
+C 0xad6b si: los siete primeros
+C 0xad6e 0x0A?
+C 0xad70 si: tres
+C 0xad73 0x0E?
+C 0xad75 si: cuatro
+C 0xad78 0x12?
+C 0xad7a si: cuatro
+C 0xad7d 0x15?
+C 0xad7f si: tres
+C 0xad82 0x18?
+C 0xad84 si: tres
+C 0xad87 0x1B?
+C 0xad89 si: tres
+C 0xad8f BC, una vuelta menos
+C 0xad90 queda algo en BC?
+C 0xad91 cero si los dos bytes de BC lo son
+C 0xad92 no: atras, a 0xAD8F
+C 0xad94 los va poniendo segun la lista
+C 0xad9d HL pasa a DE, y al reves
+C 0xada1 los puntos y luego el color, uno para las ocho lineas
+C 0xada4 un momento
+C 0xadde HL pasa a DE, y al reves
+C 0xade2 los puntos y luego el color, uno para las ocho lineas
+C 0xade5 un momento
+C 0xadeb HL pasa a DE, y al reves
+C 0xadef los puntos y luego el color, uno para las ocho lineas
+C 0xadf2 un momento
+C 0xadf8 HL pasa a DE, y al reves
+C 0xadfc los puntos y luego el color, uno para las ocho lineas
+C 0xadff un momento
+C 0xae05 HL pasa a DE, y al reves
+C 0xae09 los puntos y luego el color, uno para las ocho lineas
+C 0xae0c un momento
+C 0xae12 HL pasa a DE, y al reves
+C 0xae16 los puntos y luego el color, uno para las ocho lineas
+C 0xae19 un momento
+C 0xae1f HL pasa a DE, y al reves
+C 0xae23 los puntos y luego el color, uno para las ocho lineas
+C 0xae26 un momento
+C 0xae2f casillas que cambian de color
+C 0xae32 lee casillas que cambian de color
+C 0xae33 es 0xFF?
+C 0xae35 sale de enciende_las_letras si es igual
+C 0xae37 DE al byte siguiente de casillas que cambian de color
+C 0xae38 lee casillas que cambian de color
+C 0xae39 DE al byte siguiente de casillas que cambian de color
+C 0xae3b HL, la direccion de la VRAM
+C 0xae42 a la VRAM
+C 0xae45 no: atras, a 0xAE40: a la VRAM
+C 0xae47 atras, a 0xAE32
+C 0xae49 dieciseis, de ocho bytes, y ocho ceros o unos
+C 0xae4c guarda el juego de tramas
+C 0xae4f A a cero, para que trama toca
+C 0xae53 guarda la casilla que se borra
+C 0xae56 guarda que trama toca
+C 0xae5c guarda BC mientras llama a borra_unos_puntos
+C 0xae5d que trama toca
+C 0xae60 de una casilla, con la trama que toca
+C 0xae63 BC otra vez, como en 0xAE5C
+C 0xae64 BC, una vuelta menos
+C 0xae65 queda algo en BC?
+C 0xae66 cero si los dos bytes de BC lo son
+C 0xae67 no: atras, a 0xAE5C: que trama toca
+C 0xae6c BC, una vuelta menos
+C 0xae6d queda algo en BC?
+C 0xae6e cero si los dos bytes de BC lo son
+C 0xae6f no: atras, a 0xAE6C: que trama toca
+C 0xae71 que trama toca
+C 0xae74 que trama toca + 1
+C 0xae75 que trama toca: 0x10?
+C 0xae77 no: atras, a 0xAE50: la casilla que se borra
+C 0xae79 A a cero, para que trama toca
+C 0xae7d guarda la casilla que se borra
+C 0xae80 guarda que trama toca
+C 0xae86 guarda BC mientras llama a borra_los_otros_puntos
+C 0xae87 que trama toca
+C 0xae8a la misma trama, del reves
+C 0xae8d BC otra vez, como en 0xAE86
+C 0xae8e BC, una vuelta menos
+C 0xae8f queda algo en BC?
+C 0xae90 cero si los dos bytes de BC lo son
+C 0xae91 no: atras, a 0xAE86: que trama toca
+C 0xae96 BC, una vuelta menos
+C 0xae97 queda algo en BC?
+C 0xae98 cero si los dos bytes de BC lo son
+C 0xae99 no: atras, a 0xAE96: que trama toca
+C 0xae9b que trama toca
+C 0xae9e que trama toca + 1
+C 0xae9f que trama toca: 0x10?
+C 0xaea1 no: atras, a 0xAE7A: la casilla que se borra
+C 0xaea3 fin de funde_la_pantalla
+C 0xaea4 guarda A y banderas: el bucle lo gasta
+C 0xaea5 la casilla que se borra
+C 0xaea8 la casilla leida
+C 0xaeab 8 vueltas
+C 0xaead HL, la direccion de la VRAM
+C 0xaeb0 a la VRAM
+C 0xaeb2 lo guarda donde apunta DE: a la VRAM
+C 0xaeb3 DE al byte siguiente, para la proxima
+C 0xaeb4 repite desde 0xAEB0, 8 vueltas: a la VRAM
+C 0xaeb6 la casilla que se borra
+C 0xaeb9 HL, la direccion de la VRAM
+C 0xaebc A y banderas otra vez, como en 0xAEA4
+C 0xaebe H a cero, para multiplicar solo L
+C 0xaec0 x 8: HL, la direccion de la VRAM
+C 0xaec1 x 8: HL, la direccion de la VRAM
+C 0xaec2 x 8: HL, la direccion de la VRAM
+C 0xaec3 el juego de tramas
+C 0xaec7 HL + el juego de tramas
+C 0xaec8 la casilla leida
+C 0xaece lee la casilla leida
+C 0xaecf A, solo lo comun con el juego de tramas
+C 0xaed2 HL al byte siguiente, para la proxima
+C 0xaed3 DE al byte siguiente de la casilla leida
+C 0xaed4 repite desde 0xAECE, B vueltas
+C 0xaed6 la casilla que se borra
+C 0xaed9 64: para sumarlo
+C 0xaedc la casilla que se borra + 64: para sumarlo
+C 0xaedd la casilla que se borra, byte bajo, a E
+C 0xaede la casilla que se borra, byte alto, a A
+C 0xaedf x 2: la casilla que se borra
+C 0xaee1 la casilla que se borra, byte alto: a la izquierda, con el acarreo
+C 0xaee2 la casilla que se borra, byte bajo: x 2
+C 0xaee4 la casilla que se borra, byte alto: a la izquierda, con el acarreo
+C 0xaee5 la casilla que se borra, byte alto: solo los bits de 0x1F
+C 0xaee7 no: adelante, a 0xAEFA: la casilla que se borra
+C 0xaee9 la casilla que se borra, byte bajo, a A
+C 0xaeea la casilla que se borra, byte bajo: solo los bits de 0x38
+C 0xaeec la casilla que se borra, byte bajo: 0x38?
+C 0xaeee no: adelante, a 0xAEF6: la casilla que se borra
+C 0xaef0 56 menos, al sumarlo
+C 0xaef3 la casilla que se borra + 56 menos, al sumarlo
+C 0xaef4 adelante, a 0xAEFA: la casilla que se borra
+C 0xaef6 2040 menos, al sumarlo
+C 0xaef9 la casilla que se borra + 2040 menos, al sumarlo
+C 0xaefa guarda la casilla que se borra
+C 0xaefd fin de borra_unos_puntos
+C 0xaefe guarda A y banderas: el bucle lo gasta
+C 0xaeff la casilla que se borra
+C 0xaf02 la casilla leida
+C 0xaf05 8 vueltas
+C 0xaf07 HL, la direccion de la VRAM
+C 0xaf0a a la VRAM
+C 0xaf0c lo guarda donde apunta DE: a la VRAM
+C 0xaf0d DE al byte siguiente, para la proxima
+C 0xaf0e repite desde 0xAF0A, 8 vueltas: a la VRAM
+C 0xaf10 la casilla que se borra
+C 0xaf13 HL, la direccion de la VRAM
+C 0xaf16 A y banderas otra vez, como en 0xAEFE
+C 0xaf18 H a cero, para multiplicar solo L
+C 0xaf1a x 8: HL, la direccion de la VRAM
+C 0xaf1b x 8: HL, la direccion de la VRAM
+C 0xaf1c x 8: HL, la direccion de la VRAM
+C 0xaf1d el juego de tramas
+C 0xaf21 HL + el juego de tramas
+C 0xaf22 HL, al byte de antes del juego de tramas
+C 0xaf23 la casilla leida
+C 0xaf29 lee la casilla leida
+C 0xaf2a A, solo lo comun con el juego de tramas
+C 0xaf2d HL, al byte de antes del juego de tramas
+C 0xaf2e DE al byte siguiente de la casilla leida
+C 0xaf2f repite desde 0xAF29, B vueltas
+C 0xaf31 la casilla que se borra
+C 0xaf34 64: para sumarlo
+C 0xaf37 la casilla que se borra + 64: para sumarlo
+C 0xaf38 la casilla que se borra, byte bajo, a E
+C 0xaf39 la casilla que se borra, byte alto, a A
+C 0xaf3a x 2: la casilla que se borra
+C 0xaf3c la casilla que se borra, byte alto: a la izquierda, con el acarreo
+C 0xaf3d la casilla que se borra, byte bajo: x 2
+C 0xaf3f la casilla que se borra, byte alto: a la izquierda, con el acarreo
+C 0xaf40 la casilla que se borra, byte alto: solo los bits de 0x1F
+C 0xaf42 no: adelante, a 0xAF55: la casilla que se borra
+C 0xaf44 la casilla que se borra, byte bajo, a A
+C 0xaf45 la casilla que se borra, byte bajo: solo los bits de 0x38
+C 0xaf47 la casilla que se borra, byte bajo: 0x38?
+C 0xaf49 no: adelante, a 0xAF51: la casilla que se borra
+C 0xaf4b 56 menos, al sumarlo
+C 0xaf4e la casilla que se borra + 56 menos, al sumarlo
+C 0xaf4f adelante, a 0xAF55: la casilla que se borra
+C 0xaf51 2040 menos, al sumarlo
+C 0xaf54 la casilla que se borra + 2040 menos, al sumarlo
+C 0xaf55 guarda la casilla que se borra
+C 0xaf58 fin de borra_los_otros_puntos
+C 0xafe7 6143 bytes
+C 0xafec copia BC bytes de HL a DE
+C 0xafee donde va cada barra, hasta un cero
+C 0xaff1 lee donde va cada barra, hasta un cero
+C 0xaff2 mira si A es cero
+C 0xaff3 si: adelante, a 0xB00A
+C 0xaff6 DE al byte siguiente de donde va cada barra, hasta un cero
+C 0xaff7 lee donde va cada barra, hasta un cero
+C 0xaff8 A + 0x50
+C 0xaffb DE al byte siguiente de donde va cada barra, hasta un cero
+C 0xaffc 8 vueltas
+C 0xaffe guarda DE: el bucle lo gasta
+C 0xafff 32: para sumarlo
+C 0xb004 HL + 32: para sumarlo
+C 0xb005 repite desde 0xB002, 8 vueltas
+C 0xb007 DE otra vez, como en 0xAFFE
+C 0xb008 atras, a 0xAFF1
+C 0xb013 los tres tercios
+C 0xb016 azul claro, y una franja negra
+C 0xb019 40 letras por linea
+C 0xb01c fin de pasa_los_creditos
+C 0xb01d los colores, desde el principio
+C 0xb020 las 768 casillas de ocho lineas
+C 0xb023 azul claro sobre negro
+C 0xb025 BC veces el valor A
+C 0xb028 la franja de en medio
+C 0xb031 D bytes por C filas con el valor E
+C 0xb034 H a cero, para multiplicar solo L
+C 0xb037 HL x 2, y quedan 2
+C 0xb038 HL x 2, y quedan 1
+C 0xb039 HL x 2, y ya esta
+C 0xb03a el juego de letras de los creditos
+C 0xb03e HL + el juego de letras de los creditos
+C 0xb03f donde va la letra siguiente
+C 0xb043 8 vueltas
+C 0xb045 lee el byte que toca
+C 0xb046 lo guarda en donde va la letra siguiente
+C 0xb047 HL al byte siguiente, para la proxima
+C 0xb048 donde va la letra siguiente, byte bajo, a A
+C 0xb049 donde va la letra siguiente, byte bajo + 0x20
+C 0xb04b donde va la letra siguiente, byte bajo, a E
+C 0xb04c repite desde 0xB045, 8 vueltas
+C 0xb04e donde va la letra siguiente
+C 0xb051 donde va la letra siguiente + 1
+C 0xb052 fin de pinta_letra_de_credito
+C 0xb057 32 letras por linea
+C 0xb05d guarda el juego de letras de los creditos
+C 0xb060 lee 32 letras por linea
+C 0xb061 es 0xFF?
+C 0xb063 si: treinta lineas vacias al final
+C 0xb065 0xFE?
+C 0xb067 si: la orden 254
+C 0xb069 0xFD?
+C 0xb06b si: la orden 253
+C 0xb06d 32 letras y ocho pasos hacia arriba
+C 0xb070 guarda DE: hace falta para otra cosa (8 vueltas)
+C 0xb071 8 vueltas
+C 0xb073 adelante, a 0xB088: mueve el bufer 32 bytes
+C 0xb076 DE otra vez, como en 0xB070
+C 0xb077 atras, a 0xB060
+C 0xb07f 287 bytes
+C 0xb084 copia BC bytes de HL a DE
+C 0xb086 30 vueltas
+C 0xb088 guarda BC mientras llama a sube_una_linea
+C 0xb089 mueve el bufer 32 bytes
+C 0xb08c BC otra vez, como en 0xB088
+C 0xb08d repite desde 0xB088, 30 vueltas: mueve el bufer 32 bytes
+C 0xb08f fin de deja_correr_la_pantalla
+C 0xb093 guarda donde va la letra siguiente
+C 0xb096 32 vueltas
+C 0xb098 guarda BC mientras llama a pinta_letra_de_credito
+C 0xb099 lee el byte que toca
+C 0xb09a guarda DE mientras llama a pinta_letra_de_credito
+C 0xb09b en la linea que va a entrar
+C 0xb09e DE otra vez, como en 0xB09A
+C 0xb09f DE al byte siguiente, para la proxima
+C 0xb0a0 BC otra vez, como en 0xB098
+C 0xb0a1 repite desde 0xB098, 32 vueltas: en la linea que va a entrar
+C 0xb0a3 fin de una_linea_de_credito
+C 0xb0a7 guarda el juego de letras de los creditos
+C 0xb0aa DE al byte siguiente, para la proxima
+C 0xb0ab atras, a 0xB060
+C 0xb0b0 guarda el juego de letras de los creditos
+C 0xb0b3 DE al byte siguiente, para la proxima
+C 0xb0b4 atras, a 0xB060
+C 0xb0b6 Y corta sus interrupciones
+C 0xb0bc la pantalla, por columnas
+C 0xb0c2 los puntos y luego el color, uno para las ocho lineas
+C 0xb0c5 registro 1 del VDP
+C 0xb0ce 6144 bytes
+C 0xb0d1 copia BC bytes de HL a DE
+C 0xb0d9 por columnas
+C 0xb0e2 por columnas
+C 0xb0eb HL, la direccion de la VRAM
+C 0xb0ee HL pasa a DE: HL, la direccion de la VRAM
+C 0xb0f1 64 vueltas
+C 0xb0f3 guarda BC: el bucle lo gasta
+C 0xb0f4 32: para sumarlo
+C 0xb0f9 lee el byte que toca
+C 0xb0fc HL + 32: para sumarlo
+C 0xb0fd repite desde 0xB0F9, 64 vueltas
+C 0xb0ff 2047 menos, al sumarlo
+C 0xb102 32: para sumarlo + 2047 menos, al sumarlo
+C 0xb103 BC otra vez, como en 0xB0F3
+C 0xb105 no: atras, a 0xB0F1: 64 vueltas
+C 0xb107 vuelven las interrupciones, y con ellas la musica
+C 0xb108 fin de ensenia_un_tercio
+C 0xb109 el bufer de los sprites
+C 0xb111 3 vueltas
+C 0xb113 guarda HL: el bucle lo gasta
+C 0xb114 guarda BC: hace falta para otra cosa (HL, la direccion de la VRAM)
+C 0xb115 HL, la direccion de la VRAM
+C 0xb11b a la VRAM
+C 0xb11d lo guarda donde apunta DE: a la VRAM
+C 0xb11e DE al byte siguiente, para la proxima
+C 0xb11f BC, una vuelta menos
+C 0xb120 queda algo en BC?
+C 0xb121 cero si los dos bytes de BC lo son
+C 0xb122 no: atras, a 0xB11B: a la VRAM
+C 0xb125 A + 8
+C 0xb128 BC otra vez, como en 0xB114
+C 0xb129 repite desde 0xB114, 3 vueltas: HL, la direccion de la VRAM
+C 0xb12b HL otra vez, como en 0xB113
+C 0xb12c pone el bit 5 de H
+C 0xb12f no: atras, a 0xB111: 3 vueltas
+C 0xb131 vuelven las interrupciones, y con ellas la musica
+C 0xb132 fin de guarda_el_cartel
+C 0xb136 el bufer de los sprites
+C 0xb13b 3 vueltas
+C 0xb13d guarda HL: el bucle lo gasta
+C 0xb13e guarda BC: hace falta para otra cosa (BC bytes de DE)
+C 0xb142 BC bytes de DE
+C 0xb146 A + 8
+C 0xb149 BC otra vez, como en 0xB13E
+C 0xb14a repite desde 0xB13E, 3 vueltas: BC bytes de DE
+C 0xb14c HL otra vez, como en 0xB13D
+C 0xb14d pone el bit 5 de H
+C 0xb150 no: atras, a 0xB13B: 3 vueltas
+C 0xb152 vuelven las interrupciones, y con ellas la musica
+C 0xb153 fin de repone_el_cartel
+C 0xb156 guarda HL: el bucle lo gasta
+C 0xb157 guarda DE: el bucle lo gasta
+C 0xb158 guarda BC: el bucle lo gasta
+C 0xb15a D a cero: solo cuenta E
+C 0xb15c D a cero: solo cuenta E, a L
+C 0xb15d D a cero: solo cuenta E, a H
+C 0xb15e HL + DE
+C 0xb15f repite desde 0xB15E, B vueltas
+C 0xb161 BC otra vez: donde estan los colores del dibujo
+C 0xb162 DE otra vez: donde estan los colores del dibujo
+C 0xb163 HL + DE
+C 0xb164 guarda donde estan los colores del dibujo
+C 0xb167 HL otra vez: B columnas y C lineas de DE
+C 0xb168 guarda HL: hace falta para otra cosa (B columnas y C lineas de DE)
+C 0xb169 guarda BC: hace falta para otra cosa (B columnas y C lineas de DE)
+C 0xb16a B columnas y C lineas de DE, en la direccion HL de la VRAM
+C 0xb16d BC otra vez, como en 0xB169
+C 0xb16e B: entre 2
+C 0xb170 B: entre 2
+C 0xb172 B: entre 2
+C 0xb174 HL otra vez: donde estan los colores del dibujo
+C 0xb175 pone el bit 5 de H
+C 0xb177 donde estan los colores del dibujo
+C 0xb17c guarda las filas del dibujo
+C 0xb17f guarda BC: hace falta para otra cosa (HL, la direccion de la VRAM)
+C 0xb180 guarda HL: hace falta para otra cosa (HL, la direccion de la VRAM)
+C 0xb181 HL, la direccion de la VRAM
+C 0xb184 lee el byte que toca
+C 0xb187 a la VRAM
+C 0xb189 mira si A es cero
+C 0xb18b no: atras, a 0xB187: a la VRAM
+C 0xb18d vuelven las interrupciones, y con ellas la musica
+C 0xb18f A + 0x40
+C 0xb193 A + 0, con el acarreo
+C 0xb196 DE al byte siguiente, para la proxima
+C 0xb198 no: atras, a 0xB181: HL, la direccion de la VRAM
+C 0xb19a HL otra vez, como en 0xB180
+C 0xb19b 8: para sumarlo
+C 0xb19e HL + 8: para sumarlo
+C 0xb19f 8: para sumarlo, byte bajo, a A
+C 0xb1a0 8: para sumarlo, byte bajo: solo los bits de 0x3F
+C 0xb1a2 no: adelante, a 0xB1A8
+C 0xb1a4 1984: para sumarlo
+C 0xb1a7 8: para sumarlo + 1984: para sumarlo
+C 0xb1a8 BC otra vez, como en 0xB17F
+C 0xb1a9 repite desde 0xB17F, B vueltas: HL, la direccion de la VRAM
+C 0xb1ab fin de dibujo_con_un_color_por_casilla
+C 0xb1ac sin imagen mientras se borra
+C 0xb1af los puntos
+C 0xb1b5 a cero
+C 0xb1b7 BC veces el valor A
+C 0xb1ba y los colores
+C 0xb1c0 negro sobre negro
+C 0xb1c2 BC veces el valor A
+L 0xad27 espera_del_final_1
+L 0xad8f espera_entre_dibujos_1
+L 0xae32 enciende_las_letras_1
+L 0xae40 enciende_las_letras_2
+L 0xae50 funde_la_pantalla_1
+L 0xae5c funde_la_pantalla_2
+L 0xae6c funde_la_pantalla_3
+L 0xae7a funde_la_pantalla_4
+L 0xae86 funde_la_pantalla_5
+L 0xae96 funde_la_pantalla_6
+L 0xaeb0 borra_unos_puntos_1
+L 0xaece borra_unos_puntos_2
+L 0xaef6 borra_unos_puntos_3
+L 0xaefa borra_unos_puntos_4
+L 0xaf0a borra_los_otros_puntos_1
+L 0xaf29 borra_los_otros_puntos_2
+L 0xaf51 borra_los_otros_puntos_3
+L 0xaf55 borra_los_otros_puntos_4
+L 0xaff1 monta_el_marco_1
+L 0xb002 monta_el_marco_2
+L 0xb00a monta_el_marco_3
+L 0xb045 pinta_letra_de_credito_1
+L 0xb060 lee_los_creditos_1
+L 0xb088 deja_correr_la_pantalla_1
+L 0xb098 una_linea_de_credito_1
+L 0xb0f1 ensenia_un_tercio_1
+L 0xb0f9 ensenia_un_tercio_2
+L 0xb111 guarda_el_cartel_1
+L 0xb114 guarda_el_cartel_2
+L 0xb11b guarda_el_cartel_3
+L 0xb13b repone_el_cartel_1
+L 0xb13e repone_el_cartel_2
+L 0xb15e dibujo_con_un_color_por_casilla_1
+L 0xb17f dibujo_con_un_color_por_casilla_2
+L 0xb181 dibujo_con_un_color_por_casilla_3
+L 0xb187 dibujo_con_un_color_por_casilla_4
+L 0xb1a8 dibujo_con_un_color_por_casilla_5

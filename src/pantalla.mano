@@ -1,0 +1,15 @@
+# Desperado, la pantalla de carga
+L 0x9B8C ensenia_la_pantalla Prepara el VDP a mano y copia el dibujo
+L 0x9BA3 pon_los_registros Los ocho del VDP, de su tabla
+L 0x9BBE borra_los_puntos Los tres tercios a cero
+L 0x9BC8 borra_los_colores Todas las casillas del color B
+L 0x9BCE llena_la_vram DE veces el valor B
+L 0x9BDB casillas_en_orden De 0 a 255, tres veces
+L 0x9BF4 enciende_la_pantalla Registro 1
+L 0x9BFF apunta_para_escribir HL, la direccion de la VRAM
+L 0x9C10 copia_el_dibujo Puntos y colores
+L 0x9C2B copia_a_la_vram BC bytes de HL
+D 0x9BB6 0x9BBE registros_del_vdp Del 7 al 0
+D 0x9C35 0x9C40 relleno Ceros
+D 0x9C40 0xB440 puntos_de_la_pantalla Los tres tercios seguidos
+D 0xB440 0xCC40 colores_de_la_pantalla Uno por linea

@@ -1,0 +1,103 @@
+6900 el bufer de los sprites
+6a72 la marca de lista de fondos vacia
+7243 los disparos enemigos
+72cf los enemigos
+7323 los muertos que hay que pintar
+734b el cartel, a medio componer
+7f34 lo que llama la interrupcion
+7fae la primera instruccion de los efectos, di o ret para que no suenen
+84d9 que voz es
+84da el tempo
+84db la copia de los registros del PSG
+84e1 el periodo del ruido
+84e2 la mezcla de los canales
+84e3 la copia de los volumenes
+84e6 las fichas de las voces
+8570 las cuentas del ruido
+857a que envolventes se repiten
+857b el ruido de base
+857c lo que suma su envolvente
+857d que voz lleva el ruido
+8cac la fase en que va
+8cbb la fase que hay en la memoria
+8d1b el numero en BUSCANDO FASE
+8d2b el numero en CARGANDO FASE
+8d51 una espera de la lectura, que se cambia aqui
+9005 las teclas del mando
+9006 si se juega con palanca
+9007 cuantas lineas tiene el dibujo
+9008 donde estan los colores del dibujo
+900a por donde va el mapa
+900c donde empieza el bufer de puntos
+900e donde empieza el bufer de colores
+9010 la lista de los enemigos que salen
+9012 linea del decorado, de 0 a 7
+9013 la cuenta hasta el enemigo siguiente
+9014 hacia donde mira el protagonista
+9015 las vidas
+9016 la X del protagonista
+9017 la Y del protagonista
+9018 la X nueva
+9019 la Y nueva
+901c la X de lo que se pinta
+901d la Y de lo que se pinta
+901e el paso del protagonista
+901f el dibujo que toca
+9020 el dibujo que toca, byte alto
+9021 la velocidad del disparo
+9022 la velocidad del disparo a lo alto
+9023 el primer sprite de la figura
+9024 el primer color
+9025 el segundo color
+9026 el tercer color
+9027 el cuarto color
+9028 si sigue pulsado el disparo
+9029 el juego de letras
+902b donde va la letra
+902d que objeto hay
+902e la X del objeto
+902f la Y del objeto
+9030 la cuenta del objeto
+9032 las balas del protagonista
+906e de donde leer cada loseta que entra
+9087 lo cerca que tiene que estar para tirar recto
+9091 una marca que solo se borra
+9095 el final de la lista de fondos
+9097 los puntos que hay que correr
+9098 donde se guarda el fondo
+909c el record
+909d el record, cifras de en medio
+909f los puntos
+90a0 los puntos, cifras de en medio
+90a3 los cientos de puntos que se suman
+90a4 una marca que nadie lee
+90a6 si hay un jinete en pantalla
+90a7 si suena el ruido de los jinetes
+90a9 un color que usa el jefe de la fase 5
+9211 cuenta del color
+9212 por que color va el titulo
+9214 cuenta del dibujo pequenio
+9635 donde desaparece el objeto
+9b47 el limite de abajo
+a1de la espera de cada paso
+a353 el final de rellena_un_rectangulo, ei o ret
+a46b los colores de este trozo del mapa
+ad96 por que dibujo del final va
+ae29 que trama toca
+ae2b el juego de tramas
+ae2d la casilla que se borra
+b053 el juego de letras de los creditos
+b055 donde va la letra siguiente
+b1c5 la casilla leida
+b1cd las filas del dibujo
+fd65 la recompensa del cartel
+fd67 el color del suelo
+fd68 si ha salido el jefe
+fd69 la X del jefe
+fd6a la Y del jefe
+fd6e lo que hace el jefe
+fd6f lo que le queda de hacerlo
+fd76 donde sale el jefe
+fd9a el gancho H.KEYI, que se queda en un ret
+fd9f el gancho del reloj, H.TIMI
+fda0 a donde salta el gancho del reloj

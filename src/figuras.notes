@@ -1,0 +1,5 @@
+# Lo que el cargador baja a 0x4000
+D 0x4000 0x4040 iconos_de_las_vidas Dos dibujos de 16 por 16: llena y vacia
+D 0x4040 0x48A0 figuras_del_juego El protagonista, y los dibujos sueltos que usan todas las fases
+D 0x48A0 0x4E80 letras_y_disparos Las letras, los disparos y las explosiones
+D 0x4E80 0x4E88 ultimo_trozo Ocho bytes

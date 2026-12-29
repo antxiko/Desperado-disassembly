@@ -1,0 +1,63 @@
+# Generado por tools/anota.py a partir de src/pantalla.mano. No se edita.
+L 0x9B8C ensenia_la_pantalla Prepara el VDP a mano y copia el dibujo
+L 0x9BA3 pon_los_registros Los ocho del VDP, de su tabla
+L 0x9BBE borra_los_puntos Los tres tercios a cero
+L 0x9BC8 borra_los_colores Todas las casillas del color B
+L 0x9BCE llena_la_vram DE veces el valor B
+L 0x9BDB casillas_en_orden De 0 a 255, tres veces
+L 0x9BF4 enciende_la_pantalla Registro 1
+L 0x9BFF apunta_para_escribir HL, la direccion de la VRAM
+L 0x9C10 copia_el_dibujo Puntos y colores
+L 0x9C2B copia_a_la_vram BC bytes de HL
+D 0x9BB6 0x9BBE registros_del_vdp Del 7 al 0
+D 0x9C35 0x9C40 relleno Ceros
+D 0x9C40 0xB440 puntos_de_la_pantalla Los tres tercios seguidos
+D 0xB440 0xCC40 colores_de_la_pantalla Uno por linea
+C 0x9b8c sin interrupciones mientras: los ocho del VDP, de su tabla
+C 0x9b8d los ocho del VDP, de su tabla
+C 0x9b90 los tres tercios a cero
+C 0x9b93 de 0 a 255, tres veces
+C 0x9b98 todas las casillas del color B
+C 0x9b9b registro 1
+C 0x9b9e puntos y colores
+C 0x9ba2 fin de ensenia_la_pantalla
+C 0x9ba5 del 7 al 0
+C 0x9bb3 no: atras, a 0x9BAA
+C 0x9bb5 fin de pon_los_registros
+C 0x9bc4 0 vueltas
+C 0x9bc6 DE veces el valor B
+C 0x9bce HL, la direccion de la VRAM
+C 0x9bd5 DE, una vuelta menos
+C 0x9bd6 queda algo en DE?
+C 0x9bd7 cero si los dos bytes de DE lo son
+C 0x9bd8 no: atras, a 0x9BD3
+C 0x9bda fin de llena_la_vram
+C 0x9bde HL, la direccion de la VRAM
+C 0x9be3 3 vueltas
+C 0x9be5 A a cero, y sin acarreo
+C 0x9bea no: atras, a 0x9BE6
+C 0x9bef no: atras, a 0x9BE6
+C 0x9bf1 repite desde 0x9BE5, 3 vueltas
+C 0x9bf3 fin de casillas_en_orden
+C 0x9bfe fin de enciende_la_pantalla
+C 0x9bff guarda BC: hace falta para otra cosa (al VDP)
+C 0x9c00 al VDP
+C 0x9c0e BC otra vez, como en 0x9BFF
+C 0x9c0f fin de apunta_para_escribir
+C 0x9c13 HL, la direccion de la VRAM
+C 0x9c16 los tres tercios seguidos
+C 0x9c1c BC bytes de HL
+C 0x9c22 HL, la direccion de la VRAM
+C 0x9c25 uno por linea
+C 0x9c2b lee uno por linea
+C 0x9c2c a la VRAM
+C 0x9c2e HL al byte siguiente de uno por linea
+C 0x9c2f BC, una vuelta menos
+C 0x9c30 queda algo en BC?
+C 0x9c31 cero si los dos bytes de BC lo son
+C 0x9c32 no: BC bytes de HL
+C 0x9c34 fin de copia_a_la_vram
+L 0x9baa pon_los_registros_1
+L 0x9bd3 llena_la_vram_1
+L 0x9be5 casillas_en_orden_1
+L 0x9be6 casillas_en_orden_2

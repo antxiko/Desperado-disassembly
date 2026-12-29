@@ -1,0 +1,1070 @@
+# Generado por tools/anota.py a partir de src/fase1.mano. No se edita.
+L 0xACF8 enemigo_1 Tipo 1
+L 0xACFB enemigo_2 Tipo 2
+L 0xACFE enemigo_3 Tipo 3
+L 0xAD01 entrada_azar Con el jefe fuera, salen al azar
+L 0xAD04 entrada_lista La lista de los que salen
+L 0xAD07 entrada_muertos Los muertos
+L 0xAD0A entrada_jefe El jefe
+L 0xAD0E sale_uno_al_azar Con el jefe en pantalla siguen saliendo enemigos
+L 0xAD36 elige_su_tipo De tres
+L 0xAD4E nace_A Ficha del que se para y tira
+L 0xAD7E nace_B Ficha del que cambia de idea
+L 0xADAE nace_C Ficha del tercero
+L 0xADDE sitio_al_azar De cuatro sitios
+L 0xADFD sale_por_la_derecha B, C el sitio; D, E como entra; H, L como se va
+L 0xAE0A sale_por_la_izquierda B, C el sitio; D, E como entra; H, L como se va
+L 0xAE17 sale_por_abajo B, C el sitio; D, E como entra; H, L como se va
+L 0xAE24 sale_por_arriba B, C el sitio; D, E como entra; H, L como se va
+L 0xAE31 sale_el_de_la_lista Cuando pasan las imagenes que dice, mete el siguiente
+L 0xAE4F busca_ficha_libre Si no hay, se lo salta
+L 0xAE64 mete_al_de_la_lista Los dos bits de abajo dicen que es
+L 0xAE7E suelta_una_estrella El tipo 4 es el objeto
+L 0xAE97 nace_de_la_lista_B Ficha del que cambia de idea
+L 0xAECE nace_de_la_lista_A Ficha del que se para y tira
+L 0xAEE6 guarda_su_ficha Sitio, entrada y salida
+L 0xAF05 nace_de_la_lista_C Ficha del tercero
+L 0xAF1F por_donde_sale Los bits 4 a 6 dicen por que lado
+L 0xAF7C avisa_al_jefe Se acabo la lista: sale el jefe
+L 0xAF8A anda_y_dispara Va en linea recta, se para, tira cinco veces y se marcha
+L 0xAFA9 sigue_andando Un paso mas
+L 0xAFBD se_para Coge la velocidad con la que se ira
+L 0xAFCF esta_parado Cuenta hasta el tiro siguiente
+L 0xB008 coloca_y_pinta_A Choques, limites y el dibujo que toca
+L 0xB086 cambia_de_idea Cada siete imagenes elige que hace: seguir, acercarse, huir o quedarse
+L 0xB0D1 elige_y_dispara Si venia de acercarse, tira antes
+L 0xB0E6 una_idea_al_azar De 1 a 7
+L 0xB0F3 se_va_de_la_pantalla Se le acaban las ideas: camina hasta salir
+L 0xB102 camina_a_su_salida Con su velocidad de salida
+L 0xB117 entra_en_la_pantalla Con su velocidad de entrada, veinte pasos
+L 0xB135 ya_esta_dentro Y empieza a acercarse
+L 0xB13C se_acerca Hacia el protagonista
+L 0xB150 se_aleja Al contrario
+L 0xB163 se_acerca_bajando De lado hacia el, y hacia abajo
+L 0xB177 se_acerca_subiendo De lado hacia el, y hacia arriba
+L 0xB18B sigue_igual Como al entrar
+L 0xB18D sube Dos puntos por imagen
+L 0xB195 no_se_mueve Se queda
+L 0xB197 tira_un_disparo Si hay hueco
+L 0xB1AD coloca_y_pinta_B Choques, y el dibujo segun hacia donde va
+L 0xB24C salta_y_tira Se mueve, salta y tira dinamita
+L 0xB29B elige_otro_paso De 1 a 8; el 7 es saltar
+L 0xB2B8 se_marcha Se le acaban los cambios
+L 0xB2C7 entra_andando Con su velocidad de entrada
+L 0xB2E5 camina_y_se_va Con su velocidad de salida
+L 0xB2FA va_a_saltar Acaba de entrar
+L 0xB304 paso_abajo Dos puntos
+L 0xB30F paso_a_la_derecha Dos puntos
+L 0xB31A paso_a_la_izquierda Dos puntos
+L 0xB325 paso_hacia_el De lado
+L 0xB332 paso_arriba Dos puntos
+L 0xB33C empieza_el_salto Prepara la lista de dibujos
+L 0xB34B tira_la_dinamita Si el protagonista esta mas abajo
+L 0xB36C un_paso_del_salto El dibujo que diga la lista; con un cero, tira
+L 0xB3A3 fin_del_salto Tira y vuelve a andar
+L 0xB3A9 coloca_y_pinta_C Choques y el dibujo que toca
+L 0xB427 mueve_al_jefe Quince imagenes cada cosa que hace, al azar
+L 0xB47D elige_otra_cosa Un numero al azar, y con que velocidad de lado
+L 0xB4C2 el_jefe_entra Con la velocidad que trae
+L 0xB4DB el_jefe_a_la_derecha Dos puntos
+L 0xB4E6 el_jefe_a_la_izquierda Dos puntos
+L 0xB4F1 el_jefe_mira_de_otro_modo Quieto
+L 0xB4FF el_jefe_corre Con la velocidad al azar
+L 0xB517 el_jefe_corre_y_mira Las dos cosas
+L 0xB532 el_jefe_se_para Quieto
+L 0xB53F el_jefe_te_sigue De lado, hacia el protagonista
+L 0xB551 el_jefe_dispara Una bala, y elige enseguida otra cosa
+L 0xB566 coloca_al_jefe Sin pasar de la linea 120 ni pisar el decorado
+L 0xB58D dibujo_del_jefe Dos juegos de dibujos
+L 0xB5E4 le_dan_al_jefe Parpadea cuatro imagenes; al acabar, un golpe menos. Si le dan antes, vuelve a empezar
+L 0xB5F4 un_golpe_menos Con el quinto, muere
+L 0xB61B pinta_los_muertos Los cuatro huecos, cinco imagenes cada uno
+L 0xB651 quita_el_muerto Suelta sus sprites
+L 0xB674 dibujo_del_muerto Parpadea: una imagen en negro y otra en color
+L 0xB6CB balas_contra_el_jefe Las doce, con su caja
+L 0xB700 jefe_alcanzado Empieza a parpadear
+D 0xAD0D 0xAD0E ret_suelto_1 Un RET que no se usa
+D 0xAF82 0xAF8A sitios_de_salida Cuatro: donde y por que lado
+D 0xB066 0xB086 dibujos_3 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB22C 0xB24C dibujos_4 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB408 0xB427 dibujos_5 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB5FF 0xB61B dibujos_6 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB6B9 0xB6CB dibujos_7 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB706 0xB734 resto_de_otro_uso Lo que habia en la memoria al grabar la cinta
+D 0xB734 0xB914 colores_del_cartel Los del cartel grande, 20 casillas por 24 filas
+D 0xB914 0xBA34 retrato El buscado de esta fase, 48 por 48 puntos
+D 0xBA34 0xDA34 losetas Sesenta y cuatro, de 32 por 32 puntos
+D 0xDA34 0xDE34 colores_de_las_losetas Dieciseis de cada una, al estilo del Spectrum
+D 0xDE34 0xE2E5 mapa Empieza por el 255 que para el avance. Cinco losetas por fila y dos bytes por loseta: cual es y con que colores; se lee del final al principio
+D 0xE2E5 0xE5E3 lista_de_enemigos Tres bytes cada uno: cuantas imagenes despues, quien y por donde, y en que punto
+D 0xE5E3 0xFD65 figuras Enemigos, disparos y jefe
+D 0xFD65 0xFD67 recompensa En BCD
+D 0xFD67 0xFD68 color_del_suelo Lo que se puede pisar
+D 0xFD68 0xFD78 ficha_del_jefe Donde sale, como entra y lo que aguanta
+D 0xFD78 0xFD99 final_del_bloque Hasta donde llega lo cargado
+C 0xacf8 va en linea recta, se para, tira cinco veces y se marcha
+C 0xacfb cada siete imagenes elige que hace
+C 0xacfe se mueve, salta y tira dinamita
+C 0xad01 con el jefe en pantalla siguen saliendo enemigos
+C 0xad04 cuando pasan las imagenes que dice, mete el siguiente
+C 0xad07 los cuatro huecos, cinco imagenes cada uno
+C 0xad0a quince imagenes cada cosa que hace, al azar
+C 0xad0e la lista de los enemigos que salen
+C 0xad11 lee la lista de los enemigos que salen
+C 0xad12 la lista de los enemigos que salen + 1
+C 0xad13 sale de sale_uno_al_azar si no es cero
+C 0xad14 la cuenta hasta el enemigo siguiente
+C 0xad17 la cuenta hasta el enemigo siguiente + 1
+C 0xad18 guarda la cuenta hasta el enemigo siguiente
+C 0xad1b la cuenta hasta el enemigo siguiente: 5?
+C 0xad1d sale de sale_uno_al_azar si es menor
+C 0xad1e A a cero, para la cuenta hasta el enemigo siguiente
+C 0xad1f guarda la cuenta hasta el enemigo siguiente
+C 0xad22 los enemigos
+C 0xad26 4 vueltas
+C 0xad28 tipo
+C 0xad2b es cero? (tipo)
+C 0xad2c si: de tres
+C 0xad2e 14: para sumarlo
+C 0xad31 IX, 14 mas: a lo que sigue
+C 0xad33 repite desde 0xAD28, 4 vueltas: tipo
+C 0xad35 fin de sale_uno_al_azar
+C 0xad36 un numero al azar: el registro R
+C 0xad38 un numero al azar: solo los bits de 3
+C 0xad3a un numero al azar + 1
+C 0xad3b un numero al azar: solo los bits de 3
+C 0xad3d guarda tipo
+C 0xad40 un numero al azar: 1?
+C 0xad42 si: ficha del que se para y tira
+C 0xad44 un numero al azar: 2?
+C 0xad46 si: ficha del que cambia de idea
+C 0xad48 un numero al azar: 3?
+C 0xad4a si: ficha del tercero
+C 0xad4d fin de elige_su_tipo
+C 0xad4e los tiros que le quedan: 0x0A
+C 0xad52 que dibujo lleva, a cero
+C 0xad56 lo que tarda en pararse: 0x28
+C 0xad5a si esta andando: 1
+C 0xad5e lo que falta para tirar: 0x0A
+C 0xad62 cada cuanto tira: 0x0A
+C 0xad66 de cuatro sitios
+C 0xad69 guarda X
+C 0xad6c guarda Y
+C 0xad6f guarda velocidad en X
+C 0xad72 guarda velocidad en Y
+C 0xad75 guarda velocidad en X para irse
+C 0xad78 guarda velocidad en Y para irse
+C 0xad7b uno de los cuatro grupos libres
+C 0xad7e lo que hace: 1
+C 0xad82 lo que le queda de hacerlo: 0x0F
+C 0xad86 las ideas que le quedan: 0x0A
+C 0xad8a los pasos que le quedan para entrar: 0x10
+C 0xad92 hacia donde mira, a cero
+C 0xad96 de cuatro sitios
+C 0xad99 guarda X
+C 0xad9c guarda Y
+C 0xad9f guarda velocidad en X para irse
+C 0xada2 guarda velocidad en Y para irse
+C 0xada5 guarda velocidad en X al entrar, y luego el dibujo
+C 0xada8 guarda velocidad en Y al entrar
+C 0xadab uno de los cuatro grupos libres
+C 0xadae dato 7 de la ficha, segun el tipo: 1
+C 0xadb2 dato 8 de la ficha, segun el tipo: 0x14
+C 0xadb6 dato 9 de la ficha, segun el tipo: 5
+C 0xadba dato 10 de la ficha, segun el tipo: 0x0A
+C 0xadbe dato 11 de la ficha, segun el tipo, a cero
+C 0xadc2 dato 12 de la ficha, segun el tipo, a cero
+C 0xadc6 de cuatro sitios
+C 0xadc9 guarda X
+C 0xadcc guarda Y
+C 0xadcf guarda dato 3 de la ficha, segun el tipo
+C 0xadd2 guarda dato 4 de la ficha, segun el tipo
+C 0xadd5 guarda dato 5 de la ficha, segun el tipo
+C 0xadd8 guarda dato 6 de la ficha, segun el tipo
+C 0xaddb uno de los cuatro grupos libres
+C 0xadde un numero al azar: el registro R
+C 0xade0 un numero al azar: solo los bits de 6
+C 0xade4 un numero al azar, a L
+C 0xade5 cuatro
+C 0xade8 HL + cuatro
+C 0xade9 HL al byte siguiente, que es el que toca
+C 0xadea lee el byte que toca
+C 0xadeb HL, al byte de antes de cuatro
+C 0xadec cuatro: 1?
+C 0xadee si: B, C el sitio
+C 0xadf0 cuatro: 2?
+C 0xadf2 si: B, C el sitio
+C 0xadf4 cuatro: 3?
+C 0xadf6 si: B, C el sitio
+C 0xadf8 cuatro: 4?
+C 0xadfa si: B, C el sitio
+C 0xadfc fin de sitio_al_azar
+C 0xadfd lee el byte que toca: 162 vueltas
+C 0xadfe 162 vueltas
+C 0xae00 cuatro, a C
+C 0xae09 fin de sale_por_la_derecha
+C 0xae0a lee el byte que toca: 204 vueltas
+C 0xae0b 204 vueltas
+C 0xae0d cuatro, a C
+C 0xae16 fin de sale_por_la_izquierda
+C 0xae17 lee el byte que toca
+C 0xae18 cuatro, a B
+C 0xae23 fin de sale_por_abajo
+C 0xae24 lee el byte que toca
+C 0xae25 cuatro, a B
+C 0xae30 fin de sale_por_arriba
+C 0xae31 la lista de los enemigos que salen
+C 0xae34 lee la lista de los enemigos que salen
+C 0xae35 es 0xFF?
+C 0xae37 si: se acabo la lista
+C 0xae3a la cuenta hasta el enemigo siguiente
+C 0xae3d la cuenta hasta el enemigo siguiente, contra la lista de los enemigos que salen
+C 0xae3e si: adelante, a 0xAE45: la cuenta hasta el enemigo siguiente
+C 0xae40 la cuenta hasta el enemigo siguiente + 1
+C 0xae41 guarda la cuenta hasta el enemigo siguiente
+C 0xae44 fin de sale_el_de_la_lista
+C 0xae45 A a cero, para la cuenta hasta el enemigo siguiente
+C 0xae46 guarda la cuenta hasta el enemigo siguiente
+C 0xae49 los enemigos
+C 0xae4d 6 vueltas
+C 0xae4f tipo
+C 0xae52 es cero? (tipo)
+C 0xae53 si: los dos bits de abajo dicen que es
+C 0xae55 14: para sumarlo
+C 0xae58 IX, 14 mas: a lo que sigue
+C 0xae5a repite desde 0xAE4F, 6 vueltas: tipo
+C 0xae5c 3: para sumarlo
+C 0xae5f HL + 3: para sumarlo
+C 0xae60 guarda la lista de los enemigos que salen
+C 0xae63 fin de busca_ficha_libre
+C 0xae64 HL al byte siguiente, que es el que toca
+C 0xae65 lee el byte que toca
+C 0xae66 A: solo los bits de 3
+C 0xae69 guarda tipo
+C 0xae6c 1?
+C 0xae6e si: ficha del que se para y tira
+C 0xae70 2?
+C 0xae72 si: ficha del que cambia de idea
+C 0xae74 3?
+C 0xae76 si: ficha del tercero
+C 0xae79 4?
+C 0xae7b si: el tipo 4 es el objeto
+C 0xae7d fin de mete_al_de_la_lista
+C 0xae7e A a cero, y sin acarreo
+C 0xae7f tipo, a cero
+C 0xae83 4, para que objeto hay
+C 0xae85 guarda que objeto hay
+C 0xae88 HL al byte siguiente, que es el que toca
+C 0xae89 lee el byte que toca: la X del objeto
+C 0xae8a guarda la X del objeto
+C 0xae8d 0xF5, para la Y del objeto
+C 0xae8f guarda la Y del objeto
+C 0xae92 HL al byte siguiente, para la proxima
+C 0xae93 guarda la lista de los enemigos que salen
+C 0xae96 fin de suelta_una_estrella
+C 0xae97 lo que hace: 1
+C 0xae9b lo que le queda de hacerlo: 0x0F
+C 0xae9f las ideas que le quedan: 0x0A
+C 0xaea3 los pasos que le quedan para entrar: 0x10
+C 0xaeab hacia donde mira, a cero
+C 0xaeaf guarda HL mientras llama a por_donde_sale
+C 0xaeb0 los bits 4 a 6 dicen por que lado
+C 0xaeb3 guarda X
+C 0xaeb6 guarda Y
+C 0xaeb9 guarda velocidad en X para irse
+C 0xaebc guarda velocidad en Y para irse
+C 0xaebf guarda velocidad en X al entrar, y luego el dibujo
+C 0xaec2 guarda velocidad en Y al entrar
+C 0xaec5 HL otra vez: la lista de los enemigos que salen
+C 0xaec6 HL al byte siguiente, para la proxima
+C 0xaec7 HL al byte siguiente, para la proxima
+C 0xaec8 guarda la lista de los enemigos que salen
+C 0xaecb uno de los cuatro grupos libres
+C 0xaece los tiros que le quedan: 0x0A
+C 0xaed2 que dibujo lleva, a cero
+C 0xaed6 lo que tarda en pararse: 0x28
+C 0xaeda si esta andando: 1
+C 0xaede lo que falta para tirar: 0x0A
+C 0xaee2 cada cuanto tira: 0x0A
+C 0xaee6 guarda HL mientras llama a por_donde_sale
+C 0xaee7 los bits 4 a 6 dicen por que lado
+C 0xaeea guarda X
+C 0xaeed guarda Y
+C 0xaef0 guarda dato 3 de la ficha, segun el tipo
+C 0xaef3 guarda dato 4 de la ficha, segun el tipo
+C 0xaef6 guarda dato 5 de la ficha, segun el tipo
+C 0xaef9 guarda dato 6 de la ficha, segun el tipo
+C 0xaefc HL otra vez: la lista de los enemigos que salen
+C 0xaefd HL al byte siguiente, para la proxima
+C 0xaefe HL al byte siguiente, para la proxima
+C 0xaeff guarda la lista de los enemigos que salen
+C 0xaf02 uno de los cuatro grupos libres
+C 0xaf05 dato 7 de la ficha, segun el tipo: 1
+C 0xaf09 dato 8 de la ficha, segun el tipo: 0x14
+C 0xaf0d dato 9 de la ficha, segun el tipo: 5
+C 0xaf11 dato 10 de la ficha, segun el tipo: 0x0A
+C 0xaf15 dato 11 de la ficha, segun el tipo, a cero
+C 0xaf19 dato 12 de la ficha, segun el tipo, a cero
+C 0xaf1d sitio, entrada y salida
+C 0xaf1f lee el byte que toca
+C 0xaf20 bit 4 de A?
+C 0xaf22 si: adelante, a 0xAF54
+C 0xaf24 bit 5 de A?
+C 0xaf26 si: adelante, a 0xAF68
+C 0xaf28 bit 6 de A?
+C 0xaf2a si: adelante, a 0xAF40
+C 0xaf2e HL al byte siguiente, que es el que toca
+C 0xaf36 bit 3 de A?
+C 0xaf38 no: adelante, a 0xAF3D
+C 0xaf3c fin de por_donde_sale
+C 0xaf3f fin de por_donde_sale
+C 0xaf42 HL al byte siguiente, que es el que toca
+C 0xaf4a bit 3 de A?
+C 0xaf4c no: adelante, a 0xAF51
+C 0xaf50 fin de por_donde_sale
+C 0xaf53 fin de por_donde_sale
+C 0xaf56 HL al byte siguiente, que es el que toca
+C 0xaf5e bit 2 de A?
+C 0xaf60 no: adelante, a 0xAF65
+C 0xaf64 fin de por_donde_sale
+C 0xaf67 fin de por_donde_sale
+C 0xaf6a HL al byte siguiente, que es el que toca
+C 0xaf72 bit 2 de A?
+C 0xaf74 no: adelante, a 0xAF79
+C 0xaf78 fin de por_donde_sale
+C 0xaf7b fin de por_donde_sale
+C 0xaf7c 1, para si ha salido el jefe
+C 0xaf7e guarda si ha salido el jefe
+C 0xaf81 fin de avisa_al_jefe
+C 0xaf8a X
+C 0xaf8d guarda la X de lo que se pinta
+C 0xaf90 Y
+C 0xaf93 guarda la Y de lo que se pinta
+C 0xaf96 si esta andando
+C 0xaf99 es cero? (si esta andando)
+C 0xaf9a si: cuenta hasta el tiro siguiente
+C 0xaf9c lo que tarda en pararse
+C 0xaf9f es 0xFF? (lo que tarda en pararse)
+C 0xafa1 si: un paso mas
+C 0xafa3 lo que tarda en pararse - 1
+C 0xafa4 guarda lo que tarda en pararse
+C 0xafa7 si: coge la velocidad con la que se ira
+C 0xafa9 X
+C 0xafac velocidad en X
+C 0xafaf guarda X
+C 0xafb2 Y
+C 0xafb5 velocidad en Y
+C 0xafb8 guarda Y
+C 0xafbb choques, limites y el dibujo que toca
+C 0xafbd si esta andando, a cero
+C 0xafc1 velocidad en X para irse
+C 0xafc4 guarda velocidad en X
+C 0xafc7 velocidad en Y para irse
+C 0xafca guarda velocidad en Y
+C 0xafcd choques, limites y el dibujo que toca
+C 0xafcf lo que falta para tirar
+C 0xafd2 lo que falta para tirar - 1
+C 0xafd3 guarda lo que falta para tirar
+C 0xafd6 no: choques, limites y el dibujo que toca
+C 0xafd8 cada cuanto tira
+C 0xafdb guarda lo que falta para tirar
+C 0xafe2 guarda la velocidad del disparo
+C 0xafe5 0x14, para lo cerca que tiene que estar para tirar recto
+C 0xafe7 guarda lo cerca que tiene que estar para tirar recto
+C 0xafec guarda IX: hace falta para otra cosa (busca un hueco y pone un disparo)
+C 0xafee busca un hueco y pone un disparo de la clase A
+C 0xaff1 velocidad en Y: 4
+C 0xaff5 IX otra vez: los tiros que le quedan
+C 0xaff7 los tiros que le quedan
+C 0xaffa los tiros que le quedan - 1
+C 0xaffb guarda los tiros que le quedan
+C 0xaffe no: choques, limites y el dibujo que toca
+C 0xb000 si esta andando: 1
+C 0xb004 lo que tarda en pararse: 0xFF
+C 0xb008 X
+C 0xb00b guarda la X nueva
+C 0xb00e Y
+C 0xb011 guarda la Y nueva
+C 0xb014 si ha salido de la pantalla, suelta sus sprites
+C 0xb017 tipo
+C 0xb01a es cero? (tipo)
+C 0xb01b sale de coloca_y_pinta_A si es cero: tipo
+C 0xb01c choca con el decorado y con los demas enemigos
+C 0xb01f la X nueva
+C 0xb022 guarda X
+C 0xb025 guarda Y
+C 0xb028 la X nueva, byte bajo, a A
+C 0xb029 guarda la X de lo que se pinta
+C 0xb02c la X nueva, byte alto, a A
+C 0xb02d guarda la Y de lo que se pinta
+C 0xb030 que dibujo lleva
+C 0xb033 que dibujo lleva + 1
+C 0xb034 que dibujo lleva: solo los bits de 0x0F
+C 0xb036 guarda que dibujo lleva
+C 0xb039 que dibujo lleva + 1
+C 0xb03d HL al byte siguiente, para la proxima
+C 0xb03e HL al byte siguiente, para la proxima
+C 0xb03f que dibujo lleva - 1
+C 0xb040 no: atras, a 0xB03D: el dibujo que toca
+C 0xb042 el dibujo que toca
+C 0xb045 copia un byte al dibujo que toca
+C 0xb047 copia un byte al dibujo que toca
+C 0xb049 sus sprites
+C 0xb04c guarda el primer sprite de la figura
+C 0xb04f el primer color
+C 0xb053 tipo: 2
+C 0xb057 X: 2
+C 0xb05b Y: 1
+C 0xb05f velocidad en X: 1
+C 0xb063 cuatro sprites de 16 por 16 y sus dibujos al bufer
+C 0xb086 X
+C 0xb089 guarda la X de lo que se pinta
+C 0xb08c Y
+C 0xb08f guarda la Y de lo que se pinta
+C 0xb092 lo que hace
+C 0xb095 lo que hace: 1?
+C 0xb097 si: con su velocidad de entrada, veinte pasos
+C 0xb099 lo que le queda de hacerlo
+C 0xb09c lo que le queda de hacerlo - 1
+C 0xb09d guarda lo que le queda de hacerlo
+C 0xb0a0 si: si venia de acercarse, tira antes
+C 0xb0a2 lo que hace
+C 0xb0a5 lo que hace: 0?
+C 0xb0a7 si: con su velocidad de salida
+C 0xb0a9 lo que hace: 1?
+C 0xb0ab si: con su velocidad de entrada, veinte pasos
+C 0xb0ad lo que hace: 2?
+C 0xb0af si: hacia el protagonista
+C 0xb0b2 lo que hace: 3?
+C 0xb0b4 si: al contrario
+C 0xb0b7 lo que hace: 4?
+C 0xb0b9 si: de lado hacia el, y hacia abajo
+C 0xb0bc lo que hace: 5?
+C 0xb0be si: de lado hacia el, y hacia arriba
+C 0xb0c1 lo que hace: 6?
+C 0xb0c3 si: como al entrar
+C 0xb0c6 lo que hace: 7?
+C 0xb0c8 si: dos puntos por imagen
+C 0xb0cb lo que hace: 8?
+C 0xb0cd si: se queda
+C 0xb0d0 fin de cambia_de_idea
+C 0xb0d1 lo que hace
+C 0xb0d4 lo que hace: 2?
+C 0xb0d6 si hay hueco
+C 0xb0d9 lo que le queda de hacerlo: 7
+C 0xb0dd las ideas que le quedan
+C 0xb0e0 las ideas que le quedan - 1
+C 0xb0e1 guarda las ideas que le quedan
+C 0xb0e4 si: se le acaban las ideas
+C 0xb0e6 un numero al azar: el registro R
+C 0xb0e8 un numero al azar: solo los bits de 7
+C 0xb0ea si: de 1 a 7
+C 0xb0ec un numero al azar + 1
+C 0xb0ed guarda lo que hace
+C 0xb0f0 choques, y el dibujo segun hacia donde va
+C 0xb0f3 lo que hace, a cero
+C 0xb0f7 lo que le queda de hacerlo: 0x50
+C 0xb0fb las ideas que le quedan: 5
+C 0xb0ff choques, y el dibujo segun hacia donde va
+C 0xb102 X
+C 0xb105 velocidad en X para irse
+C 0xb108 guarda X
+C 0xb10b Y
+C 0xb10e velocidad en Y para irse
+C 0xb111 guarda Y
+C 0xb114 choques, y el dibujo segun hacia donde va
+C 0xb117 X
+C 0xb11a velocidad en X al entrar, y luego el dibujo
+C 0xb11d guarda X
+C 0xb120 Y
+C 0xb123 velocidad en Y al entrar
+C 0xb126 guarda Y
+C 0xb129 los pasos que le quedan para entrar
+C 0xb12c los pasos que le quedan para entrar - 1
+C 0xb12d guarda los pasos que le quedan para entrar
+C 0xb130 si: Y empieza a acercarse
+C 0xb132 choques, y el dibujo segun hacia donde va
+C 0xb135 lo que hace: 2
+C 0xb139 choques, y el dibujo segun hacia donde va
+C 0xb13c D y E, el paso que acerca al enemigo
+C 0xb13f X
+C 0xb142 X + D
+C 0xb143 guarda X
+C 0xb146 Y
+C 0xb149 Y + E
+C 0xb14a guarda Y
+C 0xb14d choques, y el dibujo segun hacia donde va
+C 0xb150 D y E, el paso que lo aleja
+C 0xb153 X
+C 0xb156 X + D
+C 0xb157 guarda X
+C 0xb15a Y
+C 0xb15d Y + E
+C 0xb15e guarda Y
+C 0xb161 choques, y el dibujo segun hacia donde va
+C 0xb163 D y E, el paso que acerca al enemigo
+C 0xb166 X
+C 0xb169 X + D
+C 0xb16a guarda X
+C 0xb16d Y
+C 0xb170 Y + 1
+C 0xb171 Y + 1
+C 0xb172 guarda Y
+C 0xb175 choques, y el dibujo segun hacia donde va
+C 0xb177 D y E, el paso que acerca al enemigo
+C 0xb17a X
+C 0xb17d X + D
+C 0xb17e guarda X
+C 0xb181 Y
+C 0xb184 Y - 1
+C 0xb185 Y - 1
+C 0xb186 guarda Y
+C 0xb189 choques, y el dibujo segun hacia donde va
+C 0xb18b con su velocidad de entrada, veinte pasos
+C 0xb18d Y
+C 0xb190 Y - 1
+C 0xb191 Y - 1
+C 0xb192 guarda Y
+C 0xb195 choques, y el dibujo segun hacia donde va
+C 0xb19b guarda la velocidad del disparo
+C 0xb19e 0x28, para lo cerca que tiene que estar para tirar recto
+C 0xb1a0 guarda lo cerca que tiene que estar para tirar recto
+C 0xb1a5 guarda IX: hace falta para otra cosa (busca un hueco y pone un disparo)
+C 0xb1a7 busca un hueco y pone un disparo de la clase A
+C 0xb1aa IX otra vez, como en 0xB1A5
+C 0xb1ac fin de tira_un_disparo
+C 0xb1ad X
+C 0xb1b0 guarda la X nueva
+C 0xb1b3 Y
+C 0xb1b6 guarda la Y nueva
+C 0xb1b9 si ha salido de la pantalla, suelta sus sprites
+C 0xb1bc tipo
+C 0xb1bf es cero? (tipo)
+C 0xb1c0 sale de coloca_y_pinta_B si es cero: tipo
+C 0xb1c1 choca con el decorado y con los demas enemigos
+C 0xb1c4 la X nueva
+C 0xb1c7 guarda X
+C 0xb1ca guarda Y
+C 0xb1cd la X nueva, byte bajo, a A
+C 0xb1ce guarda la X de lo que se pinta
+C 0xb1d1 la X nueva, byte alto, a A
+C 0xb1d2 guarda la Y de lo que se pinta
+C 0xb1d5 D y E, el paso que acerca al enemigo
+C 0xb1d8 hacia donde mira
+C 0xb1db hacia donde mira: 1?
+C 0xb1dd si: adelante, a 0xB21D
+C 0xb1df hacia donde mira: 2?
+C 0xb1e1 si: adelante, a 0xB222
+C 0xb1e3 hacia donde mira: 3?
+C 0xb1e5 si: adelante, a 0xB227
+C 0xb1ea velocidad en X al entrar, y luego el dibujo
+C 0xb1ed velocidad en X al entrar, y luego el dibujo + 1
+C 0xb1ee velocidad en X al entrar, y luego el dibujo: solo los bits de 3
+C 0xb1f0 guarda velocidad en X al entrar, y luego el dibujo
+C 0xb1f3 velocidad en X al entrar, y luego el dibujo + 1
+C 0xb1f4 HL al byte siguiente, para la proxima
+C 0xb1f5 HL al byte siguiente, para la proxima
+C 0xb1f6 velocidad en X al entrar, y luego el dibujo - 1
+C 0xb1f7 no: atras, a 0xB1F4: el dibujo que toca
+C 0xb1f9 el dibujo que toca
+C 0xb1fc copia un byte al dibujo que toca
+C 0xb1fe copia un byte al dibujo que toca
+C 0xb200 sus sprites
+C 0xb203 guarda el primer sprite de la figura
+C 0xb206 el primer color
+C 0xb20a tipo: 1
+C 0xb20e X: 1
+C 0xb212 Y: 0x0A
+C 0xb216 lo que hace: 0x0A
+C 0xb21a cuatro sprites de 16 por 16 y sus dibujos al bufer
+C 0xb220 atras, a 0xB1EA: velocidad en X al entrar, y luego el dibujo
+C 0xb225 atras, a 0xB1EA: velocidad en X al entrar, y luego el dibujo
+C 0xb22a atras, a 0xB1EA: velocidad en X al entrar, y luego el dibujo
+C 0xb24c 1, para si hay un jinete en pantalla
+C 0xb24e guarda si hay un jinete en pantalla
+C 0xb251 X
+C 0xb254 guarda la X de lo que se pinta
+C 0xb257 Y
+C 0xb25a guarda la Y de lo que se pinta
+C 0xb25d lo que hace
+C 0xb260 lo que hace: 1?
+C 0xb262 si: con su velocidad de entrada
+C 0xb264 lo que le queda de hacerlo
+C 0xb267 lo que le queda de hacerlo - 1
+C 0xb268 guarda lo que le queda de hacerlo
+C 0xb26b si: de 1 a 8
+C 0xb26d lo que hace
+C 0xb270 es cero? (lo que hace)
+C 0xb271 si: con su velocidad de salida
+C 0xb273 1?
+C 0xb275 si: con su velocidad de entrada
+C 0xb277 2?
+C 0xb279 si: dos puntos
+C 0xb27c 3?
+C 0xb27e si: dos puntos
+C 0xb281 4?
+C 0xb283 si: dos puntos
+C 0xb286 5?
+C 0xb288 si: dos puntos
+C 0xb28b 6?
+C 0xb28d si: de lado
+C 0xb290 7?
+C 0xb292 si: el dibujo que diga la lista
+C 0xb295 8?
+C 0xb297 si: dos puntos
+C 0xb29a fin de salta_y_tira
+C 0xb29b los cambios que le quedan
+C 0xb29e los cambios que le quedan - 1
+C 0xb29f guarda los cambios que le quedan
+C 0xb2a2 si: se le acaban los cambios
+C 0xb2a4 un numero al azar: el registro R
+C 0xb2a6 un numero al azar: solo los bits de 7
+C 0xb2a8 un numero al azar + 1
+C 0xb2a9 guarda lo que hace
+C 0xb2ac lo que le queda de hacerlo: 0x0A
+C 0xb2b0 un numero al azar: 7?
+C 0xb2b2 prepara la lista de dibujos
+C 0xb2b5 choques y el dibujo que toca
+C 0xb2b8 lo que hace, a cero
+C 0xb2bc los cambios que le quedan: 5
+C 0xb2c0 lo que le queda de hacerlo: 0x50
+C 0xb2c4 choques y el dibujo que toca
+C 0xb2c7 lo que le queda de hacerlo
+C 0xb2ca lo que le queda de hacerlo - 1
+C 0xb2cb guarda lo que le queda de hacerlo
+C 0xb2ce si: acaba de entrar
+C 0xb2d0 X
+C 0xb2d3 velocidad en X al entrar
+C 0xb2d6 guarda X
+C 0xb2d9 Y
+C 0xb2dc velocidad en Y al entrar
+C 0xb2df guarda Y
+C 0xb2e2 choques y el dibujo que toca
+C 0xb2e5 X
+C 0xb2e8 velocidad en X para irse
+C 0xb2eb guarda X
+C 0xb2ee Y
+C 0xb2f1 velocidad en Y para irse
+C 0xb2f4 guarda Y
+C 0xb2f7 choques y el dibujo que toca
+C 0xb2fa prepara la lista de dibujos
+C 0xb2fd lo que hace: 7
+C 0xb301 choques y el dibujo que toca
+C 0xb304 Y
+C 0xb307 Y + 1
+C 0xb308 Y + 1
+C 0xb309 guarda Y
+C 0xb30c choques y el dibujo que toca
+C 0xb30f X
+C 0xb312 X + 1
+C 0xb313 X + 1
+C 0xb314 guarda X
+C 0xb317 choques y el dibujo que toca
+C 0xb31a X
+C 0xb31d X - 1
+C 0xb31e X - 1
+C 0xb31f guarda X
+C 0xb322 choques y el dibujo que toca
+C 0xb325 D y E, el paso que acerca al enemigo
+C 0xb328 X
+C 0xb32b X + D
+C 0xb32c guarda X
+C 0xb32f choques y el dibujo que toca
+C 0xb332 Y
+C 0xb335 Y - 1
+C 0xb336 Y - 1
+C 0xb337 guarda Y
+C 0xb33a choques y el dibujo que toca
+C 0xb33c 16 vueltas
+C 0xb33e guarda lo que le queda de hacerlo
+C 0xb344 guarda por donde va el salto
+C 0xb347 guarda por donde va el salto, byte alto
+C 0xb34a fin de empieza_el_salto
+C 0xb34f guarda la velocidad del disparo
+C 0xb352 0x14, para lo cerca que tiene que estar para tirar recto
+C 0xb354 guarda lo cerca que tiene que estar para tirar recto
+C 0xb357 la Y del protagonista
+C 0xb35a Y
+C 0xb35d sale de tira_la_dinamita si es menor (Y)
+C 0xb360 guarda IX: hace falta para otra cosa (busca un hueco y pone un disparo)
+C 0xb362 busca un hueco y pone un disparo de la clase A
+C 0xb365 velocidad en Y al entrar: 3
+C 0xb369 IX otra vez, como en 0xB360
+C 0xb36b fin de tira_la_dinamita
+C 0xb36c por donde va el salto
+C 0xb36f por donde va el salto, byte alto
+C 0xb372 A a cero, para una marca que nadie lee
+C 0xb373 guarda una marca que nadie lee
+C 0xb376 lee el byte que toca
+C 0xb377 HL al byte siguiente, para la proxima
+C 0xb378 guarda por donde va el salto
+C 0xb37b guarda por donde va el salto, byte alto
+C 0xb37e mira si A es cero
+C 0xb37f tira y vuelve a andar
+C 0xb383 la lista de los enemigos que salen
+C 0xb386 lee la lista de los enemigos que salen
+C 0xb387 la lista de los enemigos que salen + 1
+C 0xb388 Y
+C 0xb38b si: adelante, a 0xB38E: Y
+C 0xb38d Y + 1
+C 0xb38e guarda Y
+C 0xb391 guarda la Y de lo que se pinta
+C 0xb394 X
+C 0xb397 guarda la X de lo que se pinta
+C 0xb39d HL al byte siguiente, para la proxima
+C 0xb39e HL al byte siguiente, para la proxima
+C 0xb39f repite desde 0xB39D, B vueltas
+C 0xb3a1 adelante, a 0xB3E3: el dibujo que toca
+C 0xb3a3 si el protagonista esta mas abajo
+C 0xb3a8 fin de fin_del_salto
+C 0xb3a9 X
+C 0xb3ac guarda la X nueva
+C 0xb3af Y
+C 0xb3b2 guarda la Y nueva
+C 0xb3b5 si ha salido de la pantalla, suelta sus sprites
+C 0xb3b8 tipo
+C 0xb3bb es cero? (tipo)
+C 0xb3bc sale de coloca_y_pinta_C si es cero: tipo
+C 0xb3bd choca con el decorado y con los demas enemigos
+C 0xb3c0 la X nueva
+C 0xb3c3 guarda X
+C 0xb3c6 guarda Y
+C 0xb3c9 la X nueva, byte bajo, a A
+C 0xb3ca guarda la X de lo que se pinta
+C 0xb3cd la X nueva, byte alto, a A
+C 0xb3ce guarda la Y de lo que se pinta
+C 0xb3d4 que dibujo lleva
+C 0xb3d7 que dibujo lleva + 1
+C 0xb3d8 que dibujo lleva: solo los bits de 3
+C 0xb3da guarda que dibujo lleva
+C 0xb3dd que dibujo lleva + 1
+C 0xb3de HL al byte siguiente, para la proxima
+C 0xb3df HL al byte siguiente, para la proxima
+C 0xb3e0 que dibujo lleva - 1
+C 0xb3e1 no: atras, a 0xB3DE: el dibujo que toca
+C 0xb3e3 el dibujo que toca
+C 0xb3e6 2 bytes
+C 0xb3e9 copia BC bytes de HL a DE en: el dibujo que toca
+C 0xb3eb sus sprites
+C 0xb3ee guarda el primer sprite de la figura
+C 0xb3f1 el primer color
+C 0xb3f5 tipo: 1
+C 0xb3f9 X: 1
+C 0xb3fd Y: 0x0B
+C 0xb401 velocidad en X al entrar: 0x0B
+C 0xb405 cuatro sprites de 16 por 16 y sus dibujos al bufer
+C 0xb427 las doce, con su caja
+C 0xb42a si ha salido el jefe
+C 0xb42e lo que le queda de hacerlo
+C 0xb431 lo que le queda de hacerlo - 1
+C 0xb432 guarda lo que le queda de hacerlo
+C 0xb435 si: un numero al azar, y con que velocidad de lado
+C 0xb437 lo que hace el jefe
+C 0xb43a es cero? (lo que hace el jefe)
+C 0xb43b si: con la velocidad que trae
+C 0xb43f si: una bala, y elige enseguida otra cosa
+C 0xb443 si: una bala, y elige enseguida otra cosa
+C 0xb447 si: de lado, hacia el protagonista
+C 0xb44b si: de lado, hacia el protagonista
+C 0xb44f si: una bala, y elige enseguida otra cosa
+C 0xb453 si: dos puntos
+C 0xb457 si: dos puntos
+C 0xb45b si: con la velocidad al azar
+C 0xb45f si: con la velocidad al azar
+C 0xb463 si: las dos cosas
+C 0xb467 si: las dos cosas
+C 0xb46b si: quieto
+C 0xb46f si: con la velocidad al azar
+C 0xb473 si: una bala, y elige enseguida otra cosa
+C 0xb477 si: una bala, y elige enseguida otra cosa
+C 0xb47a quieto
+C 0xb47d un numero al azar: el registro R
+C 0xb47f un numero al azar: solo los bits de 0x0F
+C 0xb481 un numero al azar + 1
+C 0xb482 guarda lo que hace el jefe
+C 0xb485 0x0F, para lo que le queda de hacerlo
+C 0xb487 guarda lo que le queda de hacerlo
+C 0xb48a lo que hace el jefe
+C 0xb48d lo que hace el jefe: 8?
+C 0xb48f si: sin pasar de la linea 120 ni pisar el decorado
+C 0xb492 lo que hace el jefe: 0x0B?
+C 0xb494 no: sin pasar de la linea 120 ni pisar el decorado
+C 0xb497 un numero al azar: el registro R
+C 0xb499 un numero al azar: solo los bits de 3
+C 0xb49b un numero al azar - 1
+C 0xb49c un numero al azar, a C
+C 0xb49d si: adelante, a 0xB4BB: la velocidad del jefe, de lado
+C 0xb49f un numero al azar: 1?
+C 0xb4a1 si: adelante, a 0xB4A7: lo que le queda de hacerlo
+C 0xb4a5 adelante, a 0xB4A9: lo que le queda de hacerlo
+C 0xb4aa lo que le queda de hacerlo
+C 0xb4ad lo que le queda de hacerlo: 9?
+C 0xb4af si: adelante, a 0xB4BB: la velocidad del jefe, de lado
+C 0xb4b1 lo que le queda de hacerlo: 0x0A?
+C 0xb4b3 no: adelante, a 0xB4BB: la velocidad del jefe, de lado
+C 0xb4b6 A, con los bits de 4 del reves
+C 0xb4b8 A, con los bits de 8 puestos
+C 0xb4bc guarda la velocidad del jefe, de lado
+C 0xb4bf sin pasar de la linea 120 ni pisar el decorado
+C 0xb4c2 como entra el jefe, de lado
+C 0xb4c5 como entra el jefe, de lado, a C
+C 0xb4c6 la X del jefe
+C 0xb4c9 la X del jefe + como entra el jefe, de lado
+C 0xb4ca guarda la X del jefe
+C 0xb4cd como entra el jefe, a lo alto
+C 0xb4d0 como entra el jefe, a lo alto, a C
+C 0xb4d1 la Y del jefe
+C 0xb4d4 la Y del jefe + como entra el jefe, a lo alto
+C 0xb4d5 guarda la Y del jefe
+C 0xb4d8 dos juegos de dibujos
+C 0xb4db la X del jefe
+C 0xb4de la X del jefe + 2
+C 0xb4e0 guarda la X del jefe
+C 0xb4e3 sin pasar de la linea 120 ni pisar el decorado
+C 0xb4e6 la X del jefe
+C 0xb4e9 la X del jefe + 0xFE
+C 0xb4eb guarda la X del jefe
+C 0xb4ee sin pasar de la linea 120 ni pisar el decorado
+C 0xb4f1 la Y del jefe
+C 0xb4f4 guarda la Y del jefe
+C 0xb4f7 1, para si usa los otros dibujos
+C 0xb4f9 guarda si usa los otros dibujos
+C 0xb4fc sin pasar de la linea 120 ni pisar el decorado
+C 0xb4ff la Y del jefe
+C 0xb502 guarda la Y del jefe
+C 0xb505 1, para si corre
+C 0xb507 guarda si corre
+C 0xb50a la X del jefe
+C 0xb50d la X del jefe, a C
+C 0xb50e la velocidad del jefe, de lado
+C 0xb511 la velocidad del jefe, de lado + la X del jefe
+C 0xb512 guarda la X del jefe
+C 0xb515 sin pasar de la linea 120 ni pisar el decorado
+C 0xb517 la Y del jefe
+C 0xb51a guarda la Y del jefe
+C 0xb51d la X del jefe
+C 0xb520 la X del jefe, a C
+C 0xb521 la velocidad del jefe, de lado
+C 0xb524 la velocidad del jefe, de lado + la X del jefe
+C 0xb525 guarda la X del jefe
+C 0xb528 1, para si corre
+C 0xb52a guarda si corre
+C 0xb52d guarda si usa los otros dibujos
+C 0xb530 sin pasar de la linea 120 ni pisar el decorado
+C 0xb532 la Y del jefe
+C 0xb535 guarda la Y del jefe
+C 0xb538 1, para si usa los otros dibujos
+C 0xb53a guarda si usa los otros dibujos
+C 0xb53d sin pasar de la linea 120 ni pisar el decorado
+C 0xb53f D y E, el paso que acerca al enemigo
+C 0xb542 la X del jefe
+C 0xb545 la X del jefe + D
+C 0xb546 guarda la X del jefe
+C 0xb549 la Y del jefe
+C 0xb54c guarda la Y del jefe
+C 0xb54f sin pasar de la linea 120 ni pisar el decorado
+C 0xb554 guarda la velocidad del disparo
+C 0xb557 0x28, para lo cerca que tiene que estar para tirar recto
+C 0xb559 guarda lo cerca que tiene que estar para tirar recto
+C 0xb55e busca un hueco y pone un disparo de la clase A
+C 0xb561 1, para lo que le queda de hacerlo
+C 0xb563 guarda lo que le queda de hacerlo
+C 0xb566 la X del jefe
+C 0xb569 guarda la X nueva
+C 0xb56c 0x78, para el limite de abajo
+C 0xb56e guarda el limite de abajo
+C 0xb571 recorta X e Y
+C 0xb574 prueba el sitio nuevo
+C 0xb577 0xA8, para el limite de abajo
+C 0xb579 guarda el limite de abajo
+C 0xb57c la X nueva
+C 0xb57f la X nueva, byte bajo, a A
+C 0xb580 guarda la X del jefe
+C 0xb583 guarda la X de lo que se pinta
+C 0xb586 la X nueva, byte alto, a A
+C 0xb587 guarda la Y del jefe
+C 0xb58a guarda la Y de lo que se pinta
+C 0xb58d si usa los otros dibujos
+C 0xb590 es cero? (si usa los otros dibujos)
+C 0xb591 si: adelante, a 0xB598: si corre
+C 0xb596 adelante, a 0xB59B: si corre
+C 0xb59b si corre
+C 0xb59e es cero? (si corre)
+C 0xb5a2 no: adelante, a 0xB5CC: lo que le queda de hacerlo
+C 0xb5a4 el paso del jefe
+C 0xb5a7 el paso del jefe + 1
+C 0xb5a8 el paso del jefe: solo los bits de 3
+C 0xb5aa guarda el paso del jefe
+C 0xb5ad el paso del jefe + 1
+C 0xb5ae HL al byte siguiente, para la proxima
+C 0xb5af HL al byte siguiente, que es el que toca
+C 0xb5b0 el paso del jefe - 1
+C 0xb5b1 no: atras, a 0xB5AE
+C 0xb5b3 lee el byte que toca: el dibujo que toca
+C 0xb5b4 guarda el dibujo que toca
+C 0xb5b7 HL al byte siguiente, que es el que toca
+C 0xb5b8 lee el byte que toca: el dibujo que toca, byte alto
+C 0xb5b9 guarda el dibujo que toca, byte alto
+C 0xb5c3 guarda si usa los otros dibujos
+C 0xb5c6 parpadea cuatro imagenes
+C 0xb5c9 con mascara, en el bufer
+C 0xb5cc HL + DE
+C 0xb5cd lo que le queda de hacerlo
+C 0xb5d0 lo que le queda de hacerlo: 3?
+C 0xb5d2 si: adelante, a 0xB5DC
+C 0xb5d4 lo que le queda de hacerlo: 0x0A?
+C 0xb5d6 si: adelante, a 0xB5E0
+C 0xb5da atras, a 0xB5AE
+C 0xb5de atras, a 0xB5AE
+C 0xb5e2 atras, a 0xB5AE
+C 0xb5e4 lo que le queda de parpadear
+C 0xb5e7 es cero? (lo que le queda de parpadear)
+C 0xb5e8 sale de le_dan_al_jefe si es cero: lo que le queda de parpadear
+C 0xb5ea guarda lo que le queda de parpadear
+C 0xb5ed con el quinto, muere
+C 0xb5f0 A: a la derecha: el bit 0 sale al acarreo
+C 0xb5f1 sale de le_dan_al_jefe si no hay acarreo: con el quinto, muere
+C 0xb5f2 saca BC, que se guardo antes de llegar aqui
+C 0xb5f3 fin de le_dan_al_jefe
+C 0xb5f4 los golpes que aguanta
+C 0xb5f7 los golpes que aguanta - 1
+C 0xb5f8 guarda los golpes que aguanta
+C 0xb5fb si: cuarenta imagenes, el cartel con sus tiros, la recompensa y la fase siguiente
+C 0xb5fe fin de un_golpe_menos
+C 0xb61b los muertos que hay que pintar
+C 0xb61f 4 vueltas
+C 0xb621 lo que le queda al muerto
+C 0xb624 es cero? (lo que le queda al muerto)
+C 0xb625 si: adelante, a 0xB643
+C 0xb628 guarda lo que le queda al muerto
+C 0xb62b X del muerto
+C 0xb62e guarda la X de lo que se pinta
+C 0xb631 Y del muerto
+C 0xb634 guarda la Y de lo que se pinta
+C 0xb637 adelante, a 0xB64B: lo que le queda al muerto
+C 0xb63a guarda IX: hace falta para otra cosa (cuatro sprites de 16 por 16 y sus)
+C 0xb63c guarda BC: hace falta para otra cosa (cuatro sprites de 16 por 16 y sus)
+C 0xb63d cuatro sprites de 16 por 16 y sus dibujos al bufer
+C 0xb640 BC otra vez, como en 0xB63C
+C 0xb641 IX otra vez, como en 0xB63A
+C 0xb643 5: para sumarlo
+C 0xb646 IX, 5 mas: a lo que sigue
+C 0xb648 repite desde 0xB621, 4 vueltas: lo que le queda al muerto
+C 0xb64a fin de pinta_los_muertos
+C 0xb64b lo que le queda al muerto
+C 0xb64e es cero? (lo que le queda al muerto)
+C 0xb64f no: parpadea
+C 0xb651 lo que le queda al muerto, a cero
+C 0xb655 sus sprites
+C 0xb65a adelante, a 0xB667
+C 0xb65d 33: para sumarlo
+C 0xb660 HL + 33: para sumarlo
+C 0xb661 adelante, a 0xB667
+C 0xb664 saca DE, que se guardo antes de llegar aqui
+C 0xb665 atras, a 0xB643
+C 0xb66a guarda BC: el bucle lo gasta
+C 0xb66b 7 bytes
+C 0xb670 copia BC bytes de HL a DE
+C 0xb672 BC otra vez, como en 0xB66A
+C 0xb673 fin de quita_el_muerto
+C 0xb674 de que tipo era
+C 0xb677 de que tipo era: 1?
+C 0xb679 si: suelta sus sprites
+C 0xb67b guarda A y banderas: hace falta para otra cosa (sus sprites)
+C 0xb67c sus sprites
+C 0xb67f guarda el primer sprite de la figura
+C 0xb682 A y banderas otra vez, como en 0xB67B
+C 0xb686 HL al byte siguiente, para la proxima
+C 0xb687 HL al byte siguiente, para la proxima
+C 0xb688 HL al byte siguiente, para la proxima
+C 0xb689 HL al byte siguiente, para la proxima
+C 0xb68a HL al byte siguiente, para la proxima
+C 0xb68b HL al byte siguiente, que es el que toca
+C 0xb68d no: atras, a 0xB686
+C 0xb68f lee el byte que toca: el dibujo que toca
+C 0xb690 guarda el dibujo que toca
+C 0xb693 HL al byte siguiente, que es el que toca
+C 0xb694 lee el byte que toca: el dibujo que toca, byte alto
+C 0xb695 guarda el dibujo que toca, byte alto
+C 0xb698 HL al byte siguiente, para la proxima
+C 0xb699 el primer color
+C 0xb69c lo que le queda al muerto
+C 0xb69f lo que le queda al muerto: solo los bits de 1
+C 0xb6a1 no: adelante, a 0xB6B1
+C 0xb6a3 A a cero, para el primer color
+C 0xb6a4 guarda el primer color
+C 0xb6a7 guarda el segundo color
+C 0xb6aa guarda el tercer color
+C 0xb6ad guarda el cuarto color
+C 0xb6b0 fin de dibujo_del_muerto
+C 0xb6b1 guarda BC: el bucle lo gasta
+C 0xb6b2 4 bytes
+C 0xb6b5 copia BC bytes de HL a DE
+C 0xb6b7 BC otra vez, como en 0xB6B1
+C 0xb6b8 fin de dibujo_del_muerto
+C 0xb6cb la X del jefe
+C 0xb6ce la X del jefe, byte alto, a E
+C 0xb6cf la X del jefe, byte bajo, a D
+C 0xb6d2 A + la X del jefe, byte bajo
+C 0xb6d6 A + la X del jefe, byte alto
+C 0xb6d8 las balas del protagonista
+C 0xb6db 12 vueltas
+C 0xb6dd guarda BC mientras llama a jefe_alcanzado
+C 0xb6de lee las balas del protagonista
+C 0xb6df mira si A es cero
+C 0xb6e0 si: adelante, a 0xB6F8
+C 0xb6e2 HL al byte siguiente de las balas del protagonista
+C 0xb6e3 B, de las balas del protagonista
+C 0xb6e4 HL al byte siguiente de las balas del protagonista
+C 0xb6e5 C, de las balas del protagonista
+C 0xb6e6 guarda HL mientras llama a jefe_alcanzado
+C 0xb6ee A=1 si dos cajas se tocan
+C 0xb6f1 es cero? (A=1 si dos cajas se tocan)
+C 0xb6f2 empieza a parpadear
+C 0xb6f5 HL otra vez, como en 0xB6E6
+C 0xb6f6 HL, al byte de antes
+C 0xb6f7 HL, al byte de antes
+C 0xb6f8 5: para sumarlo
+C 0xb6fb HL + 5: para sumarlo
+C 0xb6fc BC otra vez, como en 0xB6DD
+C 0xb6fd repite desde 0xB6DD, 12 vueltas
+C 0xb6ff fin de balas_contra_el_jefe
+C 0xb700 5, para lo que le queda de parpadear
+C 0xb702 guarda lo que le queda de parpadear
+C 0xb705 fin de jefe_alcanzado
+L 0xad28 sale_uno_al_azar_1
+L 0xae45 sale_el_de_la_lista_1
+L 0xaf3d por_donde_sale_1
+L 0xaf40 por_donde_sale_2
+L 0xaf51 por_donde_sale_3
+L 0xaf54 por_donde_sale_4
+L 0xaf65 por_donde_sale_5
+L 0xaf68 por_donde_sale_6
+L 0xaf79 por_donde_sale_7
+L 0xb03d coloca_y_pinta_A_1
+L 0xb1ea coloca_y_pinta_B_1
+L 0xb1f4 coloca_y_pinta_B_2
+L 0xb21d coloca_y_pinta_B_3
+L 0xb222 coloca_y_pinta_B_4
+L 0xb227 coloca_y_pinta_B_5
+L 0xb38e un_paso_del_salto_1
+L 0xb39d un_paso_del_salto_2
+L 0xb3de coloca_y_pinta_C_1
+L 0xb3e3 coloca_y_pinta_C_2
+L 0xb4a7 elige_otra_cosa_1
+L 0xb4a9 elige_otra_cosa_2
+L 0xb4bb elige_otra_cosa_3
+L 0xb598 dibujo_del_jefe_1
+L 0xb59b dibujo_del_jefe_2
+L 0xb5ae dibujo_del_jefe_3
+L 0xb5cc dibujo_del_jefe_4
+L 0xb5dc dibujo_del_jefe_5
+L 0xb5e0 dibujo_del_jefe_6
+L 0xb621 pinta_los_muertos_1
+L 0xb643 pinta_los_muertos_2
+L 0xb64b pinta_los_muertos_3
+L 0xb667 quita_el_muerto_1
+L 0xb686 dibujo_del_muerto_1
+L 0xb6b1 dibujo_del_muerto_2
+L 0xb6dd balas_contra_el_jefe_1
+L 0xb6f8 balas_contra_el_jefe_2

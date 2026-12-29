@@ -1,0 +1,46 @@
+# Generado por tools/anota.py a partir de src/cargador.mano. No se edita.
+L 0xD2F0 arranque Lo que llama el BASIC con DEFUSR=54000: pone RAM en las paginas 1 y 2, se copia a la 1 y salta alli
+L 0xD302 mapea_la_ram Deja RAM en las paginas 1 y 2, para tener 48 KB planos de 0x4000 a 0xFFFF
+L 0xD30F busca_ram_en_la_pagina Prueba los 16 slots uno por uno y se queda con el primero que aguante una escritura en (HL)
+L 0xD313 prueba_slot_primario
+L 0xD317 prueba_este_slot
+L 0xD32C no_hay_ram_aqui
+L 0xD337 ram_encontrada
+C 0xd2f0 Sin interrupciones de aqui en adelante
+C 0xd2f1 Primero, RAM debajo de las paginas 1 y 2
+C 0xd2f4 El resto de este mismo bloque
+C 0xd2f7 A la pagina 1, que acaba de quedar en RAM
+C 0xd2fa 400 bytes; de aqui al final del bloque solo hay 341, los demas son lo que hubiera detras
+C 0xd2fd copia El resto de este mismo bloque en: A la pagina 1
+C 0xd2ff Y a correr desde alli
+C 0xd302 La pagina 1
+C 0xd305 prueba los 16 slots uno por uno y se queda con el primero que aguante una escritura en
+C 0xd308 La pagina 2
+C 0xd30b prueba los 16 slots uno por uno y se queda con el primero que aguante una escritura en
+C 0xd30e La pagina 0 se queda con la ROM, que es de donde sale el ENASLT que usa la busqueda
+C 0xd30f 0x80: slot primario 0, subslot 0, y el bit 7 puesto, que le dice a ENASLT que mire tambien el subslot
+C 0xd311 Cuatro slots primarios que recorrer
+C 0xd313 Deja el bit 7 y el numero de slot primario, y pone a cero los dos bits de subslot
+C 0xd315 Cuatro subslots dentro de cada primario
+C 0xd317 guarda A y banderas mientras llama a la BIOS
+C 0xd318 guarda BC mientras llama a la BIOS
+C 0xd319 guarda HL mientras llama a la BIOS
+C 0xd31a Mapea el slot que dice A en la pagina donde cae HL
+C 0xd31d HL otra vez: Escribe un valor en el primer byte
+C 0xd31e Escribe un valor en el primer byte de la pagina...
+C 0xd320 ...y lo lee de vuelta
+C 0xd323 Si no vuelve igual, ahi no hay RAM
+C 0xd325 Y un segundo valor, distinto: con uno solo colaria una ROM que ya lo tuviera puesto
+C 0xd327 lee el byte que toca
+C 0xd32a Los dos han vuelto: es RAM, y se sale dejandola mapeada
+C 0xd32c BC otra vez: Siguiente subslot
+C 0xd32d A y banderas otra vez: Siguiente subslot
+C 0xd32e Siguiente subslot: son los bits 2 y 3 del identificador
+C 0xd330 Los cuatro subslots
+C 0xd332 Agotados, al siguiente slot primario
+C 0xd333 Y los cuatro primarios
+C 0xd334 no: prueba_slot_primario
+C 0xd336 Si no encuentra RAM vuelve igual, con el ultimo slot que probo mapeado
+C 0xd337 Deshace la pila de la vuelta en curso y sale sin tocar el mapeo
+C 0xd338 saca A y banderas, que se guardo antes de llegar aqui
+C 0xd339 fin de ram_encontrada

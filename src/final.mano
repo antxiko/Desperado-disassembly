@@ -1,0 +1,58 @@
+# Desperado, final: lo escrito a mano (work/gen_fases.py)
+L 0xACF8 el_final La pelicula, los creditos y otra vez la primera fase
+L 0xAD24 espera_del_final Cinco esperas largas
+L 0xAD50 siguiente_dibujo_del_final Los va poniendo segun la lista
+L 0xAD8C espera_entre_dibujos Un momento
+L 0xAD9A dibujo_de_32_por_4 Los siete primeros
+L 0xADDB dibujo_de_40_por_3 Tres
+L 0xADE8 dibujo_de_40_por_4 Cuatro
+L 0xADF5 dibujo_de_32_por_6 Cuatro
+L 0xAE02 dibujo_de_48_por_5 Tres
+L 0xAE0F dibujo_de_40_por_2 Tres
+L 0xAE1C dibujo_de_16_por_3 Tres
+L 0xAE2F enciende_las_letras Pone de otro color las casillas de la lista
+L 0xAE49 funde_la_pantalla Dieciseis pasadas de puntos
+L 0xAEA4 borra_unos_puntos De una casilla, con la trama que toca
+L 0xAEFE borra_los_otros_puntos La misma trama, del reves
+L 0xAFE1 monta_el_marco La pantalla de los creditos, a base de barras
+L 0xB016 pasa_los_creditos Color y texto
+L 0xB01D colorea_los_creditos Azul claro, y una franja negra
+L 0xB034 pinta_letra_de_credito En la linea que va a entrar
+L 0xB057 lee_los_creditos 40 letras por linea; 255 acaba
+L 0xB079 deja_correr_la_pantalla Treinta lineas vacias al final
+L 0xB090 una_linea_de_credito 32 letras y ocho pasos hacia arriba
+L 0xB0A4 letras_de_otro_juego La orden 254
+L 0xB0AD letras_normales La orden 253
+L 0xB0B6 pinta_la_pelicula La pantalla del cartel de cine
+L 0xB0C8 sube_una_linea Mueve el bufer 32 bytes
+L 0xB0D3 ensenia_el_bufer Los tres tercios
+L 0xB0EB ensenia_un_tercio Por columnas
+L 0xB109 guarda_el_cartel De la VRAM a la memoria: los tercios de arriba y su color
+L 0xB133 repone_el_cartel De la memoria a la VRAM
+L 0xB156 dibujo_con_un_color_por_casilla Los puntos y luego el color, uno para las ocho lineas
+L 0xB1AC borra_todo Pantalla a negro
+C 0xB01D los colores, desde el principio
+C 0xB020 las 768 casillas de ocho lineas
+C 0xB023 azul claro sobre negro
+C 0xB028 la franja de en medio
+C 0xB1AC sin imagen mientras se borra
+C 0xB1AF los puntos
+C 0xB1B5 a cero
+C 0xB1BA y los colores
+C 0xB1C0 negro sobre negro
+D 0xAD96 0xAD9A por_que_dibujo_va Donde va en la lista, y dos ceros
+D 0xADA7 0xADDB dibujos_del_final Donde esta cada uno, 26
+D 0xAE29 0xAE2F cuentas_del_fundido La pasada, la trama y la casilla
+D 0xAF59 0xAFE1 tramas_del_fundido Dieciseis, de ocho bytes, y ocho ceros o unos
+D 0xB053 0xB057 cursor_de_los_creditos El juego de letras y donde va la siguiente
+D 0xB154 0xB156 suelto_B154 Dos ceros
+D 0xB1C5 0xB1CD casilla_leida Ocho bytes de la VRAM
+D 0xB1CD 0xB1CE cuantas_filas Del dibujo que se pinta
+D 0xB1CE 0xB734 resto_de_otro_uso Lo que habia en la memoria al grabar la cinta
+D 0xB734 0xCF34 cartel_de_cine La pantalla, por columnas
+D 0xCF34 0xD234 colores_del_cartel Uno por casilla
+D 0xD234 0xE233 letras_y_figuras_del_cartel Lo que va apareciendo encima
+D 0xE233 0xED56 creditos 32 letras por linea
+D 0xED56 0xEE1E orden_de_los_dibujos Que se va poniendo, hasta un cero
+D 0xEE1E 0xEF29 luces Casillas que cambian de color
+D 0xEF29 0xF08D barras_del_marco Donde va cada barra, hasta un cero

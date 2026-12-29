@@ -1,0 +1,113 @@
+# Generado por tools/anota.py a partir de src/cargador2.mano. No se edita.
+L 0x5000 lee_la_cinta Guarda el buzon de cambios, y pantalla, figuras y programa
+L 0x5048 aplica_los_cambios Si en 0xFDE8 hay tres 0xC9, cambia los bytes que se le digan
+L 0x507A mira_el_otro_buzon Vidas y fase, por 0xC350
+L 0x509C lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0x5145 fin_de_lectura Apaga el motor y repone el borde
+D 0x5154 0x5155 suelto_5154 Un cero al final del bloque
+C 0x5009 copia BC bytes de HL a DE
+C 0x5017 acarreo: lee_la_cinta dice que no
+C 0x5018 la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x5024 copia BC bytes de HL a DE
+C 0x5028 al VDP
+C 0x502a mira si A es cero
+C 0x502b mira si A es cero
+C 0x502e al VDP
+C 0x5035 al VDP
+C 0x5037 mira si A es cero
+C 0x5038 mira si A es cero
+C 0x503b al VDP
+C 0x503d sin interrupciones mientras: la LD-BYTES del Spectrum
+C 0x5047 acarreo: lee_la_cinta dice que no
+C 0x5048 la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x5054 copia BC bytes de HL a DE
+C 0x505a guarda BC: el bucle lo gasta
+C 0x5064 3 vueltas
+C 0x5066 lee el byte que toca
+C 0x5069 no: vidas y fase, por 0xC350
+C 0x506c HL al byte siguiente, que es el que toca
+C 0x506d repite desde 0x5066, 3 vueltas
+C 0x5070 HL al byte siguiente, que es el que toca
+C 0x5071 E, byte bajo de la direccion leida
+C 0x5072 HL al byte siguiente, que es el que toca
+C 0x5073 D, byte alto de la direccion leida
+C 0x5074 HL al byte siguiente, que es el que toca
+C 0x5075 lee el byte que toca
+C 0x5076 HL al byte siguiente, para la proxima
+C 0x5077 lo guarda donde apunta DE
+C 0x5078 repite desde 0x5071, B vueltas
+C 0x507f no: adelante, a 0x5086
+C 0x508b no: adelante, a 0x5094
+C 0x508f si: adelante, a 0x5094
+C 0x5094 BC otra vez, como en 0x505A
+C 0x509c la rutina: apaga el motor y repone el borde
+C 0x509f guarda HL: se saca mas adelante, en otra parte
+C 0x50a0 guarda A y banderas: hace falta para otra cosa (elige el registro del PSG)
+C 0x50a7 elige el registro del PSG
+C 0x50a9 A y banderas otra vez, como en 0x50A0
+C 0x50ab guarda A en el otro juego
+C 0x50ad sin interrupciones: va a usar la pila o el VDP
+C 0x50b2 adelante, a 0x5122
+C 0x50b5 no: atras, a 0x50B2
+C 0x50ba repite desde 0x50BA, B vueltas
+C 0x50bd queda algo en HL?
+C 0x50be cero si los dos bytes de HL lo son
+C 0x50bf no: atras, a 0x50BA
+C 0x50c1 adelante, a 0x511E
+C 0x50c4 no: atras, a 0x50B2
+C 0x50c8 adelante, a 0x511E
+C 0x50cb no: atras, a 0x50B2
+C 0x50d0 no: atras, a 0x50B2
+C 0x50d3 no: atras, a 0x50C6
+C 0x50d7 adelante, a 0x5122
+C 0x50da no: atras, a 0x50B2
+C 0x50df no: atras, a 0x50D5
+C 0x50e1 adelante, a 0x5122
+C 0x50e4 sale de lee_un_bloque si la llamada vuelve con NC
+C 0x50e9 adelante, a 0x5103
+C 0x50eb recupera el A guardado
+C 0x50ec no: adelante, a 0x50F3
+C 0x50f1 adelante, a 0x50FD
+C 0x50f6 sale de lee_un_bloque si no es cero
+C 0x50fa DE al byte siguiente, para la proxima
+C 0x50fb adelante, a 0x50FF
+C 0x50fd IX al byte siguiente
+C 0x5100 guarda A en el otro juego
+C 0x5105 adelante, a 0x511E
+C 0x5108 sale de lee_un_bloque si la llamada vuelve con NC
+C 0x5110 no: atras, a 0x5105
+C 0x5116 DE es cero?
+C 0x5117 cero si los dos bytes de DE lo son
+C 0x5118 no: atras, a 0x50EB
+C 0x511d sale con las banderas de esa comparacion de lee_un_bloque
+C 0x511e adelante, a 0x5122
+C 0x5121 sale de lee_un_bloque si la llamada vuelve con NC
+C 0x5125 no: atras, a 0x5124
+C 0x5127 mira si A es cero
+C 0x512a sale de lee_un_bloque si es cero
+C 0x5133 si: atras, a 0x5128
+C 0x513d al VDP
+C 0x5141 al VDP
+C 0x5143 acarreo: lee_un_bloque dice que no
+C 0x5144 sale con acarreo de lee_un_bloque
+C 0x514d al VDP
+C 0x5151 al VDP
+C 0x5153 fin de fin_de_lectura
+L 0x5066 aplica_los_cambios_1
+L 0x5071 aplica_los_cambios_2
+L 0x5086 mira_el_otro_buzon_1
+L 0x5094 mira_el_otro_buzon_2
+L 0x50b2 lee_un_bloque_1
+L 0x50ba lee_un_bloque_2
+L 0x50c6 lee_un_bloque_3
+L 0x50d5 lee_un_bloque_4
+L 0x50eb lee_un_bloque_5
+L 0x50f3 lee_un_bloque_6
+L 0x50fd lee_un_bloque_7
+L 0x50ff lee_un_bloque_8
+L 0x5103 lee_un_bloque_9
+L 0x5105 lee_un_bloque_10
+L 0x511e lee_un_bloque_11
+L 0x5122 lee_un_bloque_12
+L 0x5124 lee_un_bloque_13
+L 0x5128 lee_un_bloque_14

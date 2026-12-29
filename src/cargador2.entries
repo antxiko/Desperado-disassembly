@@ -1,0 +1,2 @@
+0x5000  # jp 0x5000 en 0xD2FF
+0x5145  # lee_un_bloque la mete en la pila

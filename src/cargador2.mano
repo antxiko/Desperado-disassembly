@@ -1,0 +1,7 @@
+# Desperado, la parte del cargador que corre en 0x5000
+L 0x5000 lee_la_cinta Guarda el buzon de cambios, y pantalla, figuras y programa
+L 0x5048 aplica_los_cambios Si en 0xFDE8 hay tres 0xC9, cambia los bytes que se le digan
+L 0x507A mira_el_otro_buzon Vidas y fase, por 0xC350
+L 0x509C lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0x5145 fin_de_lectura Apaga el motor y repone el borde
+D 0x5154 0x5155 suelto_5154 Un cero al final del bloque

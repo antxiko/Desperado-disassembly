@@ -1,0 +1,314 @@
+# Desperado, el programa: lo escrito a mano
+L 0x7E10 arranque Pone la pila, la RAM y la interrupcion, y ensenia el menu
+L 0x7E53 partida_nueva Cuatro vidas y el marcador a cero
+L 0x7E61 empieza_la_fase Vacia las listas y monta el primer trozo de decorado
+L 0x7ED1 una_imagen Vuelta entera de la partida: decorado, enemigos, protagonista y a la pantalla
+L 0x7F12 fin_de_la_vuelta Mira los aciertos, la pausa y otra vez
+L 0x7F1A mira_la_pausa Si esta pulsada la tecla de parar, espera a que se suelte y a que se pulse otra
+L 0x7F2B espera_una_tecla Hasta que haya alguna
+L 0x7F31 interrupcion Toca la musica cincuenta veces por segundo y vuelve sin pasar por la BIOS
+L 0x7F46 espera_BC BC esperas de mil vueltas
+L 0x7F56 copia_la_rom Pasa 15 KB de la ROM a 0xB734; no se ha visto quien la llame
+L 0x7F6B calla_las_tres_voces Apunta las tres a una partitura vacia
+L 0x7F7D sonido_de_la_fase Pone y quita el ruido de los jinetes, en las fases 1 y 3
+L 0x7FA3 quita_el_ruido Deja la voz callada
+L 0x7FAE pon_efecto_si_libre El sonido DE en la voz A, si no esta tocando otro
+L 0x7FB4 pon_sonido El sonido DE en la voz A, aunque pise a otro
+L 0x7FBD busca_voz_libre Mira la voz A y las siguientes
+L 0x7FE9 prepara_la_voz Borra la ficha de la voz A y le apunta la partitura DE
+L 0x8008 toca_la_musica Las tres voces, la envolvente del ruido y al PSG
+L 0x8016 una_voz Descuenta su nota y, si se acaba, lee la siguiente
+L 0x8035 lee_la_partitura Una nota, o una orden si el byte pasa de 0x7F
+L 0x8044 es_una_nota Saca su periodo de la tabla, con el transporte de la voz
+L 0x8057 empieza_la_nota Enciende el canal y arranca las envolventes
+L 0x806F deja_la_partitura Guarda por donde va y pone la duracion
+L 0x8081 sigue_la_nota Un cuadro menos de esta nota
+L 0x8096 paso_de_volumen Una de las dos partes de la envolvente de volumen
+L 0x80D7 paso_de_tono Una de las tres partes de la envolvente de tono
+L 0x813A saca_la_voz Volumen y periodo de esta voz, a la copia de los registros
+L 0x816C envolvente_del_ruido Mueve el periodo del ruido
+L 0x81B6 arranca_el_volumen Carga las dos partes de la envolvente de volumen
+L 0x81CE arranca_el_tono Carga las tres partes de la envolvente de tono
+L 0x81E6 arranca_el_ruido Carga las dos partes de la envolvente del ruido
+L 0x8202 orden_volumen El byte que sigue es el volumen
+L 0x820B orden_duracion El byte que sigue es la duracion, por el tempo
+L 0x8220 orden_mezcla Tono, ruido o los dos
+L 0x822B orden_fin Calla la voz
+L 0x8250 orden_tempo Saca el tempo de una division
+L 0x826A orden_ruido Fija el periodo del ruido
+L 0x827E orden_silencio Espera sin tocar
+L 0x8282 orden_desde_el_principio Vuelve al comienzo de la partitura
+L 0x8291 orden_ligadura Suma varias duraciones
+L 0x82B4 orden_dan_vueltas Marca que envolventes se repiten
+L 0x82C8 orden_instrumento Copia 15 bytes de la tabla de instrumentos
+L 0x8311 orden_instrumento_de_ruido Copia 6 bytes de la tabla del ruido
+L 0x834B mezcla_del_canal Pone los bits de esta voz en el registro 7
+L 0x8368 orden_frase Salta a una frase y guarda por donde iba
+L 0x8384 orden_fin_de_frase Vuelve a donde estaba
+L 0x8395 orden_transporte Sube o baja las notas de esta voz
+L 0x839F transporte_de_la_voz HL, donde se guarda
+L 0x83AA multiplica HL = A por DE
+L 0x83BF divide BC entre DE
+L 0x83D9 elemento_de_la_tabla HL, la palabra A de la tabla HL
+L 0x83E6 manda_al_psg Los once primeros registros, de la copia al PSG
+L 0x8C53 carga_la_fase Pinta el aviso y lee de la cinta la fase que toca
+L 0x8C94 busca_la_cabecera Lee cabeceras de ocho bytes hasta dar con la suya
+L 0x8CBC lee_la_fase Las dos instrucciones que siguen vienen en la cabecera de la cinta: a donde y cuanto
+L 0x8CDB falla_la_carga ERROR DE CARGA y a buscar otra vez
+L 0x8CEE fase_cargada Un RET
+L 0x8CEF espera_el_error Ocho esperas largas con el aviso puesto
+L 0x8D2D lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0x8D43 busca_el_tono Espera un cambio en la senial
+L 0x8D66 espera_la_sincronia El pulso corto que acaba el tono
+L 0x8D7C un_byte_leido El primero es la marca y los demas van a la memoria
+L 0x8D96 un_bit Dos pulsos largos son un 1 y dos cortos un 0
+L 0x8DAF mide_dos_cambios Para un bit entero
+L 0x8DB3 mide_un_cambio Cuenta hasta que cambia la senial y mueve el color del borde
+L 0x8DD6 fin_de_lectura Apaga el motor y repone el borde
+L 0x90AA suma_los_puntos En BCD, y si se pasa el record lo cambia
+L 0x90CF cambia_el_record El de ahora es el mejor
+L 0x90DB pinta_puntos_y_record Las dos cifras del marcador
+L 0x9109 mueve_la_figura_del_menu Se levanta, hace su gesto y baja
+L 0x913A pinta_el_cuerpo El dibujo que toca del cuerpo
+L 0x9174 pinta_el_gesto El dibujo que toca del gesto
+L 0x91A9 interrupcion_del_menu Musica, el dibujo pequenio que se mueve y el color del titulo
+L 0x9215 espera_corta Nueve mil vueltas
+L 0x924A hacia_el_protagonista D y E, el paso que acerca al enemigo
+L 0x9290 huye_del_protagonista D y E, el paso que lo aleja
+L 0x92D6 no_pises_nada Choca con el decorado y con los demas enemigos
+L 0x92EC apunta_al_protagonista B y C, la velocidad de un disparo hacia el
+L 0x932C apunta_a_lo_alto Lo mismo con la Y
+L 0x9376 mueve_los_disparos Los veinte huecos de los disparos enemigos
+L 0x9391 un_disparo Lo mueve, mira si sale, lo cuenta, si choca con el decorado, y lo pinta
+L 0x93C8 suma_la_velocidad Con el de clase 7, lo hace la fase
+L 0x93E3 sale_de_la_pantalla Si se sale, deja libre el hueco
+L 0x93F7 pinta_la_bala Un punto de dos por ocho
+L 0x9401 pinta_la_dinamita_que_vuela Crece y mengua segun lo que le queda
+L 0x942A pinta_la_dinamita_en_el_suelo Baja con el decorado
+L 0x9445 pinta_el_de_cuatro_dibujos El que toca de los cuatro
+L 0x9466 pinta_el_que_gira De cuatro dibujos, el que toca
+L 0x9487 pinta_la_explosion De tres tamanios, el que toca
+L 0x94AD pinta_el_disparo Con el dibujo HL
+L 0x94BF gasta_su_cuenta Al acabarse, desaparece o cambia de clase
+L 0x94D7 estalla_la_dinamita Clase 8, seis imagenes y el ruido
+L 0x94EB cae_al_suelo La dinamita que volaba se queda diez imagenes
+L 0x94FC mueve_los_enemigos Los cuatro huecos, cada uno con la rutina de su tipo
+L 0x9522 enemigo_de_tipo_1 Su rutina, en la fase
+L 0x9527 enemigo_de_tipo_2 Su rutina, en la fase
+L 0x952C enemigo_de_tipo_3 Su rutina, en la fase
+L 0x9531 enemigo_de_tipo_4 No es un enemigo: el objeto
+L 0x9536 dispara_un_enemigo Busca un hueco y pone un disparo de la clase A
+L 0x9575 se_tocan A=1 si dos cajas se tocan: BC y HL una, DE e IX la otra
+L 0x95B9 si_se_tocan A=1
+L 0x95BC no_se_tocan A=0
+L 0x95BE coge_sprites_para_el_enemigo Uno de los cuatro grupos libres; si no hay, no sale
+L 0x95D9 no_pises_a_otro_enemigo Si se tocaria con otro, se queda donde estaba
+L 0x962A mueve_el_objeto La estrella que baja con el decorado y lo que sale de ella
+L 0x965B elige_dibujo_del_objeto Estrella, bolsa, vida o dinamita
+L 0x96A0 toca_el_objeto Las balas abren la estrella; lo demas se coge
+L 0x96DA abre_la_estrella Al azar: dinamita, bolsa o vida, a partes iguales
+L 0x96FB toca_vida Las dos primeras de cada fase; a partir de la tercera la cambia por dinamita
+L 0x9710 lo_coge_el_protagonista Si se tocan
+L 0x9733 coge_una_vida Una mas, y la pinta si cabe
+L 0x974F coge_la_bolsa Doscientos puntos
+L 0x9764 estalla_el_objeto La dinamita de la estrella
+L 0x9776 pinta_la_explosion_del_objeto De tres tamanios, el que toca
+L 0x97B5 muere_por_la_explosion Vuelve al bucle despues de perder la vida
+L 0x97C4 mira_los_aciertos Cada bala con cada enemigo
+L 0x9821 enemigo_alcanzado En la fase 5, el de tipo 2 no muere
+L 0x9838 enemigo_muerto Cien puntos y un muerto que pintar
+L 0x9882 enemigo_libre Pasa al siguiente
+L 0x988C mira_si_lo_matan Enemigos y disparos contra el protagonista
+L 0x98CD contra_un_disparo La dinamita no mata hasta que estalla
+L 0x9917 pierde_una_vida Musica, treinta imagenes cayendo y una vida menos
+L 0x9975 espera_tras_caer Un momento, y el jefe a su sitio
+L 0x998D dibuja_la_caida El protagonista, con el dibujo que toca
+L 0x99F2 fin_de_la_partida Si no era la fase 1, la vuelve a cargar de la cinta
+L 0x9A08 vacia_las_listas Muertos, enemigos, disparos y el bufer de los sprites
+L 0x9A3D maneja_al_protagonista Moverse, disparar y sus balas
+L 0x9A46 pinta_la_balsa Solo en la fase 4
+L 0x9A66 mueve_al_protagonista Lee el mando y suma tres puntos por imagen
+L 0x9AD9 mirando_a_la_derecha Sus cuatro dibujos
+L 0x9ADE mirando_de_frente Sus cuatro dibujos
+L 0x9AE1 paso_siguiente Un dibujo cada dos imagenes
+L 0x9B2D no_salgas_ni_choques Los bordes y luego el decorado
+L 0x9B38 no_salgas_de_la_pantalla Recorta X e Y
+L 0x9B46 recorta_la_y El limite de abajo lo cambian los jefes
+L 0x9B5A loseta_de_un_punto HL, el color de la casilla de BC en el bufer
+L 0x9B7C choca_con_el_decorado Prueba el sitio nuevo; si no, solo de lado, solo a lo alto, o empujado
+L 0x9BD9 se_puede_pisar Z si las dos casillas de los pies son del color del suelo
+L 0x9C04 pon_una_figura Cuatro sprites de 16 por 16 y sus dibujos al bufer
+L 0x9C89 dispara_el_protagonista Dos balas por pulsacion
+L 0x9CBC pon_la_bala En las manos, y con la direccion a la que mira
+L 0x9CFC bala_de_frente Dura ocho imagenes en lugar de cinco
+L 0x9D03 mueve_mis_balas Las doce
+L 0x9D4E se_acaba_la_bala Hueco libre
+L 0x9D54 la_para_el_decorado Si sale o si da en una pared
+L 0x9D62 mira_la_pared Los ocho colores de 0x7E08 paran los disparos
+L 0x9D7D fuera_de_la_pantalla Hueco libre
+L 0x9D81 pinta_una_figura Con mascara, en el bufer: B bytes de ancho y C lineas, en cualquier punto
+L 0x9DBC guarda_el_fondo Lo que va a tapar, a la lista de fondos
+L 0x9E13 pinta_una_linea La copia aparte y la corre los puntos que hagan falta
+L 0x9E4B mezcla_la_linea AND de la mascara y OR del dibujo
+L 0x9EB0 enemigo_fuera Si ha salido de la pantalla, suelta sus sprites
+L 0x9EC4 suelta_los_sprites Los cuatro
+L 0x9ED7 suelta_dos_sprites Los aparta a la linea 209
+L 0x9F1F cartel_de_la_fase El cartel de Wanted se compone, espera una tecla y se deshace
+L 0x9F27 deshace_el_cartel En ocho pasos de puntos
+L 0x9FA4 limpia_el_bufer Dibujos a cero y colores a blanco sobre negro
+L 0x9FC1 compone_el_cartel El del marcador y el grande, punto a punto
+L 0xA075 muere_el_jefe Cuarenta imagenes, el cartel con sus tiros, la recompensa y la fase siguiente
+L 0xA0E5 cobra_la_recompensa De cien en cien, del cartel al marcador
+L 0xA127 agujerea_el_cartel Cuatro tiros, cada uno en su sitio
+L 0xA186 suena_el_tiro Ensenia el agujero y dispara
+L 0xA190 espera_larga Copia la memoria sobre si misma veinte veces
+L 0xA1A1 gira_la_figura_del_menu Al mover la palanca o pulsar las teclas
+L 0xA1B6 prepara_la_vuelta Que dibujo y de cuantas lineas
+L 0xA206 lee_el_dibujo_de_la_pantalla De la VRAM a la memoria, por columnas
+L 0xA22C compone_un_paso Coloca ocho columnas
+L 0xA2DE pinta_dibujo_y_color Primero los puntos y luego los colores, que van detras
+L 0xA2FD pinta_un_dibujo B columnas y C lineas de DE, en la direccion HL de la VRAM
+L 0xA325 linea_siguiente_en_la_vram Al acabar una casilla pasa a la de debajo
+L 0xA33A rellena_un_rectangulo D bytes por C filas con el valor E
+L 0xA355 colorea_el_menu Los nueve rectangulos de la tabla
+L 0xA390 monta_el_decorado Las seis primeras filas de losetas, en el bufer
+L 0xA39D una_fila_de_losetas Cinco de 32 por 32
+L 0xA39F una_loseta Dibujo y colores
+L 0xA3ED colores_de_la_loseta Cuatro por cuatro casillas
+L 0xA413 convierte_el_color Tinta y papel del Spectrum, con su brillo, a un byte del MSX
+L 0xA452 colores_del_mapa Tres colores del Spectrum se cambian por los que diga el mapa
+L 0xA46C colores_de_la_loseta_A HL = 0xDA34 mas 16 por A
+L 0xA474 dibujo_de_la_loseta_A HL = 0xBA34 mas 128 por A
+L 0xA47A cuenta_losetas Suma DE tantas veces como diga A
+L 0xA480 avanza_el_decorado Una linea hacia abajo, y cada ocho tambien los colores
+L 0xA4C2 entra_una_linea_de_puntos Por arriba, cinco losetas
+L 0xA503 rebobina_el_bufer Ha llegado al principio: lo copia al final, a golpe de ldd
+L 0xA58F fila_siguiente_del_mapa Prepara de donde leer las cinco losetas que entran
+L 0xA5D7 ensenia_los_puntos Los tres tercios del bufer, a la VRAM
+L 0xA5FD ensenia_los_colores Los tres tercios, a la VRAM
+L 0xA620 colores_de_un_tercio Solo una linea de cada ocho: la que acaba de entrar
+L 0xA645 puntos_de_un_tercio Sesenta y cuatro lineas
+L 0xA663 llena_los_colores Las ocho lineas de cada casilla, de un tercio
+L 0xA685 llena_todos_los_colores Los tres tercios
+L 0xA6AB esconde_los_sprites Todos a la linea 209
+L 0xA6CA pinta_el_marcador Record y puntos a cero
+L 0xA700 pinta_un_letrero La letra A en el sitio que toca, con su color
+L 0xA73B casilla_a_vram Fila B y columna C
+L 0xA756 pinta_cifras_bcd B bytes, dos cifras cada uno
+L 0xA772 pinta_una_vida El dibujo HL en el hueco A del marcador
+L 0xA79D pinta_las_vidas Tres
+L 0xA7AB pinta_la_recompensa Las cuatro cifras del cartel
+L 0xA7BF escribe_un_texto Letra a letra, con el cursor delante
+L 0xA7CB una_letra_del_texto O una orden, si es menor que 32
+L 0xA821 pinta_el_cursor Siete lineas y una espera
+L 0xA843 pinta_la_letra Ocho lineas de la letra y avanza
+L 0xA880 espera_BC_vueltas Hasta cero
+L 0xA886 creditos_y_menu Quien lo ha hecho, una tecla, y el menu
+L 0xA904 pinta_el_menu Las cuatro opciones y la marca en la elegida
+L 0xA920 vuelta_del_menu El dibujo, la espera y las teclas
+L 0xA944 mira_las_opciones Del 1 al 3 y el 0
+L 0xA97B redefine_las_teclas Borra las opciones, pregunta y vuelve
+L 0xA9A2 pinta_la_marca Color de la opcion elegida y de la otra
+L 0xA9B9 sale_del_menu Pinta el marcador de la partida
+L 0xA9DD ensenia_los_sprites Los 32 y sus dibujos, a la VRAM
+L 0xAA07 escribe_en_colores Un texto con ordenes de color y de salto
+L 0xAA6A pide_las_teclas Las seis: abajo, arriba, derecha, izquierda, disparo y parar
+L 0xAA94 busca_tecla_pulsada Recorre las nueve filas del teclado
+L 0xAAAB apunta_la_tecla Su bit y su fila, si no estaba usada
+L 0xAAE5 tecla_con_nombre Busca su nombre en la lista
+L 0xAB03 repone_el_fondo Deshace lo pintado, de lo ultimo a lo primero
+L 0xAB4E hay_alguna_tecla Z si no hay ninguna
+L 0xAB5F lee_el_mando Teclado o palanca: disparo, izquierda, derecha, arriba y abajo
+L 0xAB90 lee_las_cinco_teclas Las elegidas, sin la de parar
+L 0xAB96 una_tecla_del_mando Su bit y su fila
+L 0xABB0 apunta_para_escribir HL, la direccion de la VRAM
+L 0xABC0 apunta_para_leer HL, la direccion de la VRAM
+L 0xABCC llena_la_vram BC veces el valor A
+L 0xABDC copia_a_la_vram BC bytes de DE
+L 0xABEA sprites_de_16 Pantalla encendida, con sprites de 16
+L 0xABEE enciende_la_pantalla Registro 1 del VDP
+L 0xABFE apaga_la_pantalla Y corta sus interrupciones
+L 0xAC0E limpia_la_pantalla Dibujos a cero y todos los colores a A
+L 0xAC22 lee_la_palanca Por el registro 14 del PSG
+C 0xA8B8 dos bytes antes de la tercera voz, que empieza en 0x898C: aqui hay una orden de fin
+C 0x80F2 si el escalon es positivo, lo suma tal cual
+C 0x8354 ya esta en el bit de esta voz
+C 0x835A el bit de tono y el de ruido van juntos, un canal mas alla
+C 0x83B7 el sumando, el doble para el bit siguiente
+C 0x83DA dos bytes por elemento
+C 0x8CEE ya esta la fase en la memoria
+C 0x91C3 dos bytes por direccion
+C 0x9D97 dos bytes por columna: mascara y dibujo
+C 0xA424 a los cuatro bits de arriba, uno a uno
+C 0xA56C mientras BC no llegue a cero: ldd lo dice en la bandera de paridad
+C 0xA58C lo mismo, con los colores
+C 0xA50C 48 bytes seguidos, sin gastar en cuentas: ldd es bastante mas rapido que lddr
+C 0xA51C ocho van
+C 0xA52C dieciseis van
+C 0xA53C veinticuatro van
+C 0xA54C treinta y dos van
+C 0xA55C cuarenta van
+C 0xA56A el ultimo de los 48
+C 0xA578 diez colores seguidos, de la misma forma
+D 0x7E00 0x7E08 colores_del_spectrum El color del MSX para cada uno de los ocho del Spectrum
+D 0x7E08 0x7E10 colores_con_brillo Los mismos con brillo; tambien los que paran los disparos
+D 0x7FBA 0x7FBD suelto_7FBA Tres ceros entre dos rutinas
+D 0x83FB 0x84BB periodos El periodo del PSG para cada nota, 96
+D 0x84BB 0x84D9 ordenes_de_la_musica La rutina de cada orden, de 0x80 a 0x8E
+D 0x84D9 0x857E estado_de_la_musica La voz en curso, el tempo, la copia de los registros del PSG y las tres fichas de 46 bytes
+D 0x857E 0x8587 vueltas_de_la_musica Por donde seguir tras cada frase, y el transporte de cada voz
+D 0x8587 0x8659 instrumentos Los de la musica: catorce, de quince bytes: envolventes de volumen y de tono
+D 0x8659 0x8665 instrumentos_de_ruido Los del ruido: dos, de seis bytes
+D 0x8665 0x868F frases_de_la_musica Donde empieza cada una
+D 0x868F 0x8854 notas_de_las_frases Las frases
+D 0x8854 0x88A3 musica_voz_1 La partitura, primera voz
+D 0x88A3 0x898A musica_voz_2 La partitura, segunda voz
+D 0x898A 0x898C fin_de_partitura Una orden de fin y un cero; aqui apunta el menu para la tercera voz, que por eso se calla
+D 0x898C 0x8A3E voz_que_no_suena La tercera voz de la musica: dura lo mismo que la primera, pero nada apunta a ella
+D 0x8A3E 0x8AB5 otra_cancion_voz_1 Una segunda musica que no se toca nunca, primera voz
+D 0x8AB5 0x8B84 otra_cancion_voz_2 Su segunda voz
+D 0x8B84 0x8B9B otra_cancion_voz_3 Su tercera voz, a golpe de ruido
+D 0x8B9B 0x8BAE son_enemigo_muerto El sonido de un enemigo que cae
+D 0x8BAE 0x8BBA son_disparo El sonido de los disparos del protagonista
+D 0x8BBA 0x8BCD son_explosion El sonido de la dinamita
+D 0x8BCD 0x8BD9 son_bolsa El sonido de coger la bolsa
+D 0x8BD9 0x8BF5 son_de_fondo El ruido de los jinetes, en las fases 1 y 3
+D 0x8BF5 0x8C08 son_tiro_en_el_cartel El sonido de cada tiro en el cartel
+D 0x8C08 0x8C15 son_cobro El sonido de cobrar la recompensa
+D 0x8C15 0x8C29 son_vida El sonido de ganar una vida
+D 0x8C29 0x8C3F son_muerte_voz_3 La musica de cuando muere
+D 0x8C3F 0x8C53 son_muerte_voz_1 La musica de cuando muere, otra voz
+D 0x8CBB 0x8CBC numero_leido El numero de la fase que hay en la cinta; con el vienen las dos instrucciones que siguen
+D 0x8CFE 0x8D2D avisos_de_carga ERROR DE CARGA, BUSCANDO FASE y CARGANDO FASE
+D 0x8DE5 0x8E6F rotulos_de_teclas ABAJO, ARRIBA, DERECHA, IZQUIERDA, DISPARO y PARAR
+D 0x8E6F 0x8EAF texto_del_menu Las cuatro opciones
+D 0x8EAF 0x8F46 texto_de_los_creditos Programa, graficos y musica
+D 0x8F46 0x8F8F letras_del_teclado La letra de cada tecla; el bit 7 dice que ya esta usada
+D 0x8F8F 0x8FEE nombres_de_teclas Las que no tienen letra
+D 0x8FEE 0x8FFA teclas_elegidas Bit y fila de las seis
+D 0x8FFA 0x8FFC tecla_de_mas Bit y fila de una septima tecla, la G; nada la lee
+D 0x8FFC 0x9004 teclas_del_menu Bit y fila del 1, el 2, el 3 y el 0
+D 0x9004 0x90AA variables Todas las de la partida
+D 0x915B 0x9174 pasos_del_cuerpo Que dibujo va en cada paso
+D 0x9195 0x91A9 pasos_del_gesto Que dibujo va en cada paso
+D 0x9211 0x9215 cuentas_del_menu Las dos esperas y por que color va
+D 0x921E 0x9234 dibujos_del_cuerpo Donde esta cada uno
+D 0x9234 0x924A dibujos_pequenios Donde esta cada uno, once
+D 0x945E 0x9466 cuatro_dibujos_1 Donde esta cada dibujo del primer disparo
+D 0x947F 0x9487 cuatro_dibujos_2 Donde esta cada dibujo del que gira
+D 0x9627 0x962A suelto_9627 Tres ceros
+D 0x9698 0x96A0 dibujos_del_objeto Donde esta cada objeto: dinamita, bolsa, vida y estrella
+D 0x9763 0x9764 vidas_que_han_salido Cuantas vidas han tocado en esta fase; se pone a cero al cargarla
+D 0x9916 0x9917 guarda_9635 Con que se repone el objeto tras caer
+D 0x99CB 0x99D3 dibujos_de_la_caida Donde esta cada dibujo de la caida
+D 0x99D3 0x99F2 pasos_de_la_caida Que dibujo va en cada imagen
+D 0x9B15 0x9B2D dibujos_del_protagonista Donde esta cada uno: cuatro a la izquierda, cuatro de frente y cuatro a la derecha
+D 0x9E79 0x9EA9 linea_a_medio_pintar Mascara y dibujo mientras se corren
+D 0x9EDF 0x9F1F tramas_del_cartel Los puntos que cambian en cada uno de los ocho pasos
+D 0xA26D 0xA2DE columnas_de_la_vuelta Que columna va en cada sitio, doce pasos
+D 0xA375 0xA390 rectangulos_del_menu Color y sitio de los nueve
+D 0xA46B 0xA46C colores_de_este_trozo Lo que cambia los colores de las losetas en esta parte del mapa
+D 0xA9D0 0xA9D1 cuenta_del_menu Vueltas hasta gastar la espera
+D 0xA9D1 0xA9DD colores_del_titulo Los del titulo del menu: once y el fin
+D 0xAB6A 0xAB90 palanca_antigua Otra lectura de la palanca, casi igual a la de 0xAC22; ningun salto llega
+D 0xAC4E 0xACF8 relleno Bytes a 255 hasta la fase

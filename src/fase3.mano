@@ -1,0 +1,94 @@
+# Desperado, fase3: lo escrito a mano (work/gen_fases.py)
+L 0xACF8 enemigo_1 Tipo 1
+L 0xACFB enemigo_2 Tipo 2
+L 0xACFE enemigo_3 Tipo 3
+L 0xAD01 entrada_azar Con el jefe fuera, salen al azar
+L 0xAD04 entrada_lista La lista de los que salen
+L 0xAD07 entrada_muertos Los muertos
+L 0xAD0A entrada_jefe El jefe
+L 0xAD0E anda_y_dispara Va en linea recta, se para, tira cinco veces y se marcha
+L 0xAD37 sigue_andando Un paso mas
+L 0xAD4B se_para Coge la velocidad con la que se ira
+L 0xAD5D esta_parado Cuenta hasta el tiro siguiente
+L 0xAD98 coloca_y_pinta_A Choques, limites y el dibujo que toca
+L 0xAE0E cambia_de_idea Cada siete imagenes elige que hace: seguir, acercarse, huir o quedarse
+L 0xAE59 elige_y_dispara Si venia de acercarse, tira antes
+L 0xAE6E una_idea_al_azar De 1 a 7
+L 0xAE7B se_va_de_la_pantalla Se le acaban las ideas: camina hasta salir
+L 0xAE8A camina_a_su_salida Con su velocidad de salida
+L 0xAE9F entra_en_la_pantalla Con su velocidad de entrada, veinte pasos
+L 0xAEBD ya_esta_dentro Y empieza a acercarse
+L 0xAEC4 se_acerca Hacia el protagonista
+L 0xAED8 se_aleja Al contrario
+L 0xAEEB se_acerca_bajando De lado hacia el, y hacia abajo
+L 0xAEFF se_acerca_subiendo De lado hacia el, y hacia arriba
+L 0xAF13 sigue_igual Como al entrar
+L 0xAF15 sube Dos puntos por imagen
+L 0xAF1D no_se_mueve Se queda
+L 0xAF1F tira_un_disparo Si hay hueco
+L 0xAF35 coloca_y_pinta_B Choques, y el dibujo segun hacia donde va
+L 0xAFA8 baja_sin_parar Dos puntos hacia abajo en cada imagen, sin tirar
+L 0xB01F sale_uno_al_azar Con el jefe en pantalla siguen saliendo enemigos
+L 0xB047 elige_su_tipo De tres
+L 0xB05B nace_A Ficha del que se para y tira
+L 0xB08B nace_B Ficha del que cambia de idea
+L 0xB0BB nace_C Ficha del tercero
+L 0xB0EB sitio_al_azar De cuatro sitios
+L 0xB10A sale_por_la_derecha B, C el sitio; D, E como entra; H, L como se va
+L 0xB117 sale_por_la_izquierda B, C el sitio; D, E como entra; H, L como se va
+L 0xB124 sale_por_abajo B, C el sitio; D, E como entra; H, L como se va
+L 0xB131 sale_por_arriba B, C el sitio; D, E como entra; H, L como se va
+L 0xB13E sale_el_de_la_lista Cuando pasan las imagenes que dice, mete el siguiente
+L 0xB15C busca_ficha_libre Si no hay, se lo salta
+L 0xB171 mete_al_de_la_lista Los dos bits de abajo dicen que es
+L 0xB18B suelta_una_estrella El tipo 4 es el objeto
+L 0xB1A1 nace_de_la_lista_B Ficha del que cambia de idea
+L 0xB1D8 nace_de_la_lista_A Ficha del que se para y tira
+L 0xB1F0 guarda_su_ficha Sitio, entrada y salida
+L 0xB20F nace_de_la_lista_C Ficha del tercero
+L 0xB229 por_donde_sale Los bits 4 a 6 dicen por que lado
+L 0xB286 avisa_al_jefe Se acabo la lista: sale el jefe
+L 0xB294 pinta_los_muertos Los cuatro huecos, cinco imagenes cada uno
+L 0xB2CA quita_el_muerto Suelta sus sprites
+L 0xB2ED dibujo_del_muerto Parpadea: una imagen en negro y otra en color
+L 0xB344 mueve_al_jefe Quince imagenes cada cosa que hace, al azar
+L 0xB382 elige_otra_cosa Un numero al azar
+L 0xB395 el_jefe_entra Con la velocidad que trae
+L 0xB3B1 el_jefe_tira_dinamita A la septima imagen
+L 0xB3EE jefe_agachado Un dibujo
+L 0xB3F3 jefe_levantado Otro dibujo
+L 0xB3F6 pinta_al_jefe_tirando Con el dibujo HL
+L 0xB41B el_jefe_a_la_derecha Dos puntos
+L 0xB43C el_jefe_a_la_izquierda Dos puntos
+L 0xB45C el_jefe_de_frente_a_la_derecha Dos puntos
+L 0xB469 el_jefe_de_frente_a_la_izquierda Dos puntos
+L 0xB476 el_jefe_se_para Quieto
+L 0xB47B el_jefe_corre_a_la_izquierda Cuatro puntos
+L 0xB488 el_jefe_corre_a_la_derecha Cuatro puntos
+L 0xB493 dibujo_corriendo El mismo en los dos sentidos
+L 0xB499 coloca_al_jefe Sin pasar de la linea 120 ni pisar el decorado
+L 0xB4BA dibujo_del_jefe De cuatro, el que toca
+L 0xB4DE le_dan_al_jefe Parpadea cuatro imagenes; al acabar, un golpe menos. Si le dan antes, vuelve a empezar
+L 0xB4EE un_golpe_menos Con el quinto, muere
+L 0xB519 balas_contra_el_jefe Las doce, con su caja
+L 0xB54E jefe_alcanzado Empieza a parpadear
+D 0xAD0D 0xAD0E ret_suelto_1 Un RET que no se usa
+D 0xADFE 0xAE0E dibujos_2 Donde esta cada dibujo, y sus colores si los lleva
+D 0xAF91 0xAFA0 ramas_que_sobran Tres saltos que en las otras fases eligen dibujo segun hacia donde anda; aqui nada llega
+D 0xAFA0 0xAFA8 dibujos_3 Donde esta cada dibujo
+D 0xB019 0xB01F dibujos_4 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB28C 0xB294 sitios_de_salida Cuatro: donde y por que lado
+D 0xB332 0xB344 dibujos_6 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB4F9 0xB519 dibujos_7 Donde esta cada dibujo, y sus colores si los lleva
+D 0xB554 0xB734 resto_de_otro_uso Lo que habia en la memoria al grabar la cinta
+D 0xB734 0xB914 colores_del_cartel Los del cartel grande, 20 casillas por 24 filas
+D 0xB914 0xBA34 retrato El buscado de esta fase, 48 por 48 puntos
+D 0xBA34 0xDA34 losetas Sesenta y cuatro, de 32 por 32 puntos
+D 0xDA34 0xDE34 colores_de_las_losetas Dieciseis de cada una, al estilo del Spectrum
+D 0xDE34 0xE2E5 mapa Empieza por el 255 que para el avance. Cinco losetas por fila y dos bytes por loseta: cual es y con que colores; se lee del final al principio
+D 0xE2E5 0xE505 lista_de_enemigos Tres bytes cada uno: cuantas imagenes despues, quien y por donde, y en que punto
+D 0xE505 0xFD65 figuras Enemigos, disparos y jefe
+D 0xFD65 0xFD67 recompensa En BCD
+D 0xFD67 0xFD68 color_del_suelo Lo que se puede pisar
+D 0xFD68 0xFD78 ficha_del_jefe Donde sale, como entra y lo que aguanta
+D 0xFD78 0xFD99 final_del_bloque Hasta donde llega lo cargado
